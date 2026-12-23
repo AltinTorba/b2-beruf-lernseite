@@ -1,0 +1,29 @@
+# Private Lernseite mit der ganzen Redemittel-Liste
+privat/
+
+# Persönliche Notizen und Chat-Inhalte
+memory/
+docs/CHAT-VERLAUF.md
+docs/PROMPTS.md
+
+# Sicherungskopien und Archive
+rezerv/
+*.zip
+*.bak
+
+# Zugangsdaten
+.env
+.env.*
+*.key
+*.pem
+
+# Dateien von Windows, macOS und Editoren
+Thumbs.db
+desktop.ini
+.DS_Store
+.vscode/
+.idea/
+
+# Node
+node_modules/
+*.log

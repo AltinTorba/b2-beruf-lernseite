@@ -1,0 +1,649 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Wortschatz B2 Beruf</title>
+<meta name="claude:search" content="Vokabeltrainer für Deutsch B2 Beruf. Man hört Wörter und Beispielsätze, tippt Lückenwörter und blättert Karteikarten durch. Eigene Wörter lassen sich hinzufügen. Ähnlich wie ein Karteikarten-Programm für Prüfungsvorbereitung.">
+<style>
+:root{box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px);
+--bg:#f2f5fa;--card:#fff;--ink:#14213d;--mute:#5b6784;--line:#d5dcea;--acc:#2455d6;--ok:#1e7f5c;--bad:#c23b3b;--mark:#ffe58a}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#0f1626;--card:#18223a;--ink:#eaf0ff;--mute:#9aa8c7;--line:#2c3a5c;--acc:#7da2ff;--ok:#5fd0a1;--bad:#ff8585;--mark:#5a4a10}}
+:root[data-theme="dark"]{--bg:#0f1626;--card:#18223a;--ink:#eaf0ff;--mute:#9aa8c7;--line:#2c3a5c;--acc:#7da2ff;--ok:#5fd0a1;--bad:#ff8585;--mark:#5a4a10}
+html{scroll-padding-top:env(safe-area-inset-top,0px)}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.5 system-ui,-apple-system,"Segoe UI",sans-serif}
+main{max-width:560px;margin:0 auto;padding:16px}
+h1{font:700 24px/1.2 Georgia,"Times New Roman",serif;margin:8px 0 4px}
+.sub{color:var(--mute);margin:0 0 14px;font-size:15px}
+nav{display:flex;flex-wrap:wrap;gap:6px;margin-bottom:14px}
+nav button{flex:1 0 30%;padding:10px 4px;border:1px solid var(--line);background:var(--card);color:var(--ink);border-radius:10px;font:inherit;font-size:13px}
+nav button[aria-pressed="true"]{background:var(--acc);color:#fff;border-color:var(--acc)}
+.card{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:20px;min-height:230px}
+.word{font:700 30px/1.2 Georgia,serif;margin:0 0 6px}
+.word mark,.ex mark{background:var(--mark);color:inherit;padding:0 3px;border-radius:3px}
+.ex{font-size:18px;margin:10px 0}
+.tip{color:var(--mute);font-size:15px}
+.row{display:flex;gap:8px;flex-wrap:wrap;margin-top:14px}
+button.b{padding:11px 14px;border-radius:10px;border:1px solid var(--line);background:var(--card);color:var(--ink);font:inherit;font-size:16px}
+button.p{background:var(--acc);color:#fff;border-color:var(--acc)}
+input[type=text]{width:100%;padding:12px;border:1px solid var(--line);border-radius:10px;background:var(--bg);color:var(--ink);font:inherit;margin-top:8px}
+.msg{min-height:26px;margin-top:10px;font-weight:600}
+.ok{color:var(--ok)}.bad{color:var(--bad)}
+.fx{border-bottom:1px solid var(--line);padding:12px 0}.fx:last-child{border:0}.lamp{display:inline-flex;flex-direction:column;gap:2px;padding:3px 4px;background:#4a536b;border-radius:6px}.lamp i{display:block;width:7px;height:7px;border-radius:50%;opacity:.45}.lamp i.r{background:#ff8a8a}.lamp i.o{background:#ffb866}.lamp i.g{background:#6fd49b}.lamp i.on{opacity:1}button.b.tl{display:inline-flex;align-items:center;justify-content:center;line-height:0;padding:0;min-width:40px;height:36px}button.b.tl .lamp{display:flex;margin:0}.pick{display:none;gap:6px;flex-wrap:wrap;margin-top:8px}button.b.pl{padding:6px 10px;font-size:14px}.ai{display:inline-flex;gap:5px;align-items:center;white-space:nowrap}.ai .i{margin-left:0}button.b.pl.r{background:#f8c9c9;color:#8c1f1f}button.b.pl.o{background:#fde0b8;color:#8a4b00}button.b.pl.g{background:#c9ecd6;color:#14633a}@media (prefers-color-scheme:dark){button.b.pl.r{background:#6b2d2d;color:#ffd5d5}button.b.pl.o{background:#6b4a1f;color:#ffe3bd}button.b.pl.g{background:#245a3d;color:#d3f5e0}}.dot-r{color:#e57373}.dot-o{color:#f0a24b}.dot-g{color:#4caf7d}button.i{display:inline-flex;align-items:center;justify-content:center;min-width:22px;height:22px;padding:0 7px;border-radius:11px;border:1px solid var(--acc);background:transparent;color:var(--acc);font:italic 700 13px Georgia,serif;margin-left:4px}#sheet{display:none;position:fixed;left:12px;right:12px;bottom:calc(12px + env(safe-area-inset-bottom,0px));background:var(--card);border:1px solid var(--line);border-radius:14px;padding:14px;box-shadow:0 8px 30px rgba(0,0,0,.35);z-index:30;max-height:60vh;overflow:auto}#sheet.on{display:block}@media (min-width:700px){#sheet{right:auto;width:420px}}#sbody{margin-bottom:10px;font-size:16px}#sbody b{display:block;margin-bottom:4px}.ih{font-size:12px;letter-spacing:.06em;text-transform:uppercase;color:var(--acc);margin-bottom:6px}.bn{display:inline-block;padding:1px 9px;border:1px solid var(--line);border-radius:8px;background:var(--bg);font-weight:600;font-size:14px;white-space:nowrap;margin:1px 2px}.bn-r{background:#f8c9c9;color:#8c1f1f;border-color:transparent}.bn-o{background:#fde0b8;color:#8a4b00;border-color:transparent}.bn-g{background:#c9ecd6;color:#14633a;border-color:transparent}@media (prefers-color-scheme:dark){.bn-r{background:#6b2d2d;color:#ffd5d5}.bn-o{background:#6b4a1f;color:#ffe3bd}.bn-g{background:#245a3d;color:#d3f5e0}}
+.seg2{flex-wrap:nowrap;gap:4px}.seg2 .b{font-size:14px;padding:8px 9px;white-space:nowrap}.seg2 .i{margin:0}.msg:empty{min-height:0;margin:0}button.b.zcard{display:flex;justify-content:space-between;align-items:center;width:100%;margin:0 0 8px;padding:14px;font-size:17px}
+.hr[data-st='r'],.hr[data-st='o'],.hr[data-st='g'],.hr[data-st='l'],.hr[data-st='b']{border:2px solid transparent;border-radius:10px;padding:8px;margin:6px 0}.hr[data-st='r']{border-color:#e57373}.hr[data-st='o']{border-color:#f0a24b}.hr[data-st='g']{border-color:#4caf7d}.hr[data-st='l']{border-color:#7da2ff}.hr[data-st='b']{border-color:#e6c15a}button.b.pl.on{box-shadow:0 0 0 2px currentColor;font-weight:700}
+details.add[open]{padding-bottom:45vh}
+.rth{border:1px solid var(--line);border-radius:10px;margin:8px 0;padding:6px 10px}.rth>summary{font-weight:700;padding:6px 0}.rtu{margin:8px 0 10px}.rrow{display:flex;justify-content:space-between;align-items:center;gap:8px;padding:6px 0;border-top:1px solid var(--line)}.ml{margin:4px 0 8px;padding-left:20px}.radd>summary{color:var(--mute);font-size:15px}textarea{width:100%;padding:10px;border:1px solid var(--line);border-radius:10px;background:var(--bg);color:var(--ink);font:inherit;margin:8px 0}.mrow{margin-top:8px}
+.mrow{display:flex;gap:8px;align-items:center}.mrow input[type=text]{flex:1;width:auto;min-width:0;margin-top:0}.mrow .b{flex-shrink:0}
+button[data-mic]{--mic:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cpath d='M12 14a3 3 0 0 0 3-3V6a3 3 0 0 0-6 0v5a3 3 0 0 0 3 3zm5-3a5 5 0 0 1-10 0H5a7 7 0 0 0 6 6.92V21h2v-3.08A7 7 0 0 0 19 11h-2z'/%3E%3C/svg%3E");font-size:0;display:inline-flex;align-items:center;gap:6px;white-space:nowrap}button[data-mic]::before{content:'';width:18px;height:18px;background:currentColor;-webkit-mask:var(--mic) center/contain no-repeat;mask:var(--mic) center/contain no-repeat}button[data-mic]::after{content:'Sprechen';font-size:14px}
+.hr{display:block}.h1{display:flex;justify-content:space-between;align-items:center;gap:8px}.hr.now{box-shadow:inset 4px 0 0 var(--acc);padding-left:8px}.wd{border-radius:4px}.sticky{position:sticky;top:env(safe-area-inset-top,0px);background:var(--card);z-index:5;padding:8px 0;border-bottom:1px solid var(--line)}.rb{display:flex;gap:6px;flex-shrink:0;align-items:center}button.b.st{width:30px;height:30px;padding:0;border-radius:50%;font-size:15px;font-weight:700;border:2px solid transparent;min-width:0}button.b.st.r{background:#f8c9c9;color:#8c1f1f}button.b.st.o{background:#fde0b8;color:#8a4b00}button.b.st.g{background:#c9ecd6;color:#14633a}button.b.st.on{border-color:currentColor}@media (prefers-color-scheme:dark){button.b.st.r{background:#6b2d2d;color:#ffd5d5}button.b.st.o{background:#6b4a1f;color:#ffe3bd}button.b.st.g{background:#245a3d;color:#d3f5e0}}.rb .b{padding:3px 12px;font-size:14px;min-width:0;height:36px}.sticky .tip{font-size:14px;margin-right:6px;display:inline-block}.bar{flex-wrap:wrap;gap:6px;margin:0 0 4px;align-items:center}.bar .b{padding:7px 8px;font-size:13px;white-space:nowrap}.bar .tip{white-space:nowrap;margin:0}.bar input{margin-right:3px}.bar #pz,.bar #st{font-size:17px;padding:8px 12px;min-width:42px}.bar button.b,.bar select{height:42px;box-sizing:border-box}.sh{display:flex;align-items:center;justify-content:space-between;margin-top:10px}.sh .tip{font-size:16px}.sh input{width:20px;height:20px;vertical-align:middle}button.b.sm{font-size:14px;padding:3px 8px;border-radius:8px}.shb{display:flex;gap:6px}.wd.on{background:#cde7ff;color:#14213d;box-shadow:0 0 0 2px #cde7ff}@media (prefers-color-scheme:dark){.wd.on{background:#3b5f93;color:#fff;box-shadow:0 0 0 2px #3b5f93}}.fx s{opacity:.8}.fx summary{color:var(--acc)}
+.count{color:var(--mute);font-size:14px;margin-top:10px;text-align:center}
+details{margin-top:18px}summary{color:var(--mute);font-size:15px}
+.add input{margin-top:6px}
+:focus-visible{outline:3px solid var(--acc);outline-offset:2px}
+</style>
+</head>
+<body>
+<main>
+<h1>Wortschatz B2 Beruf</h1>
+<p class="sub">Hören, Lücken schreiben, Sätze nachsprechen. <button class="i" data-i="mode">i Hilfe</button></p>
+<nav id="tabs">
+<button data-m="karte" aria-pressed="true">Karten</button>
+<button data-m="hoeren" aria-pressed="false">Hören</button>
+<button data-m="luecke" aria-pressed="false">Lücke</button>
+<button data-m="erkl" aria-pressed="false">Erklärung</button>
+<button data-m="fehler" aria-pressed="false">Fehler</button>
+<button data-m="fertig" aria-pressed="false">Zonen</button>
+<button data-m="hoerliste" aria-pressed="false">Hörliste</button>
+<button data-m="red" aria-pressed="false">B2-Redewendungen</button>
+<button data-m="muend" aria-pressed="false">B2-Mündliche Themen</button>
+</nav>
+<section class="card" id="view" aria-live="polite"></section>
+<p class="count" id="count"></p>
+<div class="row" id="doneRow" style="justify-content:center"><button class="b" id="dn">Beherrsche ich zu 100 %: entfernen</button></div>
+<details id="vp"><summary>Stimme: Tempo und Sprecher</summary>
+<div class="row" style="align-items:center"><button class="b" id="vs">Langsamer</button><b id="vr"></b><button class="b" id="vf">Schneller</button></div>
+<select id="vsel" style="width:100%;margin-top:10px;font:inherit;padding:10px;border-radius:10px;background:var(--card);color:var(--ink);border:1px solid var(--line)"></select>
+<p class="tip" id="vnote"></p><div class="row"><button class="b" id="vu">Liste aktualisieren</button></div><label class="tip"><input type="checkbox" id="va"> Alle Stimmen zeigen</label>
+<div class="row"><button class="b p" id="vt">Stimme testen</button><button class="i" data-i="voice">i</button></div>
+</details>
+<details class="add">
+<summary>Eigenes Wort hinzufügen</summary>
+<span class="mrow"><input type="text" id="nw" placeholder="Wort, z. B. die Frist" autocomplete="off"><button class="b sm" data-mic="nw" aria-label="Spracheingabe"></button></span>
+<span class="mrow"><input type="text" id="ns" placeholder="Beispielsatz mit dem Wort" autocomplete="off"><button class="b sm" data-mic="ns" aria-label="Spracheingabe"></button></span>
+<div class="row"><button class="b p" id="addbtn">Speichern</button></div>
+<div class="msg" id="addmsg"></div>
+</details>
+<div id="sheet" role="dialog" aria-live="polite"><div id="sbody"></div><button class="b p" id="sclose">Schließen</button></div>
+</main>
+<script>
+const BASE=[
+["die Anweisung","Bitte folgen Sie der Anweisung Ihres Vorgesetzten.","Anweisung"],
+["hinzufügen","Ich möchte dem Dokument noch eine Seite hinzufügen.","hinzufügen"],
+["erstellen","Ich habe gestern eine neue Präsentation erstellt.","erstellt"],
+["bezüglich","Bezüglich der Lieferung habe ich noch eine Frage.","Bezüglich"],
+["in Bezug auf","In Bezug auf Ihr Angebot möchte ich nachfragen.","In Bezug auf"],
+["die Beschwerde","Wir bearbeiten Ihre Beschwerde so schnell wie möglich.","Beschwerde"],
+["die Lieferung","Die Lieferung ist leider drei Tage zu spät angekommen.","Lieferung"],
+["die Verspätung","Wir entschuldigen uns für die Verspätung.","Verspätung"],
+["sich vorbereiten auf","Ich bereite mich auf die Prüfung vor.","bereite"],
+["der Wortschatz","Mein Wortschatz wird jeden Tag größer.","Wortschatz"],
+["das Redemittel","Dieses Redemittel passt gut in eine formelle E-Mail.","Redemittel"],
+["korrigieren","Könnten Sie bitte meinen Text korrigieren?","korrigieren"],
+["darauf hinweisen","Ich möchte darauf hinweisen, dass die Frist morgen endet.","hinweisen"],
+["der Konnektor","Ein Konnektor wie „deshalb“ verbindet zwei Sätze.","Konnektor"],
+["die Frist","Die Frist für die Anmeldung läuft am Freitag ab.","Frist"],
+["die Ware","Die bestellte Ware ist heute bei uns angekommen.","Ware"],
+["die Marke","Ich habe einen Laptop der Marke Lenovo bestellt.","Marke"],
+["der Hersteller","Bitte wenden Sie sich bei einem Defekt an den Hersteller.","Hersteller"],
+["erhalten","Ich habe Ihre Lieferung gestern erhalten.","erhalten"],
+["feststellen","Bei der Lieferung musste ich leider feststellen, dass ein Teil fehlt.","feststellen"],
+["verwechseln","Man darf zwei verschiedene Bestellungen nicht verwechseln.","verwechseln"],
+["inakzeptabel","Diese Verspätung ist für uns inakzeptabel.","inakzeptabel"],
+["erstatten","Wir erstatten Ihnen den Kaufpreis.","erstatten"],
+["der Betreff","Der Betreff der E-Mail soll kurz und klar sein.","Betreff"],
+["umsetzen","Wir möchten den Plan bis Ende des Monats umsetzen.","umsetzen"],
+["einfügen","Ich möchte die Tabelle in das Dokument einfügen.","einfügen"],
+["vollständig","Ihre Unterlagen sind leider nicht vollständig.","vollständig"],
+["die Wiederholung","Eine Wiederholung hilft mir beim Lernen.","Wiederholung"],
+["auf einen Blick","Die Tabelle zeigt alle Termine auf einen Blick.","auf einen Blick"],
+["hervorheben","Ich möchte die wichtigsten Wörter farbig hervorheben.","hervorheben"],
+["sichtbar","Die Schaltfläche ist nach dem Scrollen nicht mehr sichtbar.","sichtbar"],
+["in dieser Hinsicht","In dieser Hinsicht sind wir uns einig.","In dieser Hinsicht"],
+["die Schaltfläche","Klicken Sie bitte auf die Schaltfläche unten.","Schaltfläche"],
+["nützlich","Dieser Hinweis ist für die Prüfung sehr nützlich.","nützlich"],
+["die Auswahl","Zur Auswahl stehen drei verschiedene Stimmen.","Auswahl"],
+["zurücksetzen","Ich möchte alle Einstellungen zurücksetzen.","zurücksetzen"],
+["beherrschen","Nach drei Wochen beherrsche ich diese Redemittel sicher.","beherrsche"],
+["rückgängig machen","Ich möchte die letzte Änderung rückgängig machen.","rückgängig machen"],
+["aus Versehen","Ich habe die Datei aus Versehen gelöscht.","aus Versehen"],
+["selbsterklärend","Der Button ist selbsterklärend und braucht keine Anleitung.","selbsterklärend"]
+];
+const EXTRA={
+"die Anweisung":["Der Chef sagt dir, was du tun sollst.","Formell, oft im Plural: Anweisungen befolgen.","weisen = zeigen: Der Chef zeigt dir den Weg."],
+"hinzufügen":["Du machst etwas dazu.","Schriftlich und formell. Im Alltag sagt man: dazutun.","hinzu + fügen: Etwas kommt dazu und passt in die Fuge."],
+"erstellen":["Du machst ein Dokument oder eine Liste neu.","Typisch im Beruf: einen Bericht, einen Plan, eine Liste erstellen.","Du stellst etwas Neues hin."],
+"bezüglich":["Es geht um dieses Thema.","Formelle Präposition mit Genitiv: bezüglich des Angebots.","Bezug = Verbindung: Meine Frage hängt mit dem Thema zusammen."],
+"in Bezug auf":["Zu diesem Thema möchte ich etwas sagen.","Wie bezüglich, aber mit Akkusativ: in Bezug auf das Angebot.","Gleiche Idee wie bezüglich: der Bezug."],
+"die Beschwerde":["Du sagst, dass etwas nicht gut ist.","Formell: eine Beschwerde einreichen. Beschwerde über + Akkusativ.","Etwas ist dir zu schwer, deshalb beschwerst du dich."],
+"die Lieferung":["Die Ware kommt zu dir.","Wortfamilie: Liefertermin, Lieferverzug, Lieferzeit.","liefern klingt wie das englische deliver."],
+"die Verspätung":["Etwas kommt später als geplant.","Formell: Wir entschuldigen uns für die Verspätung.","Es steckt spät darin: später als geplant."],
+"sich vorbereiten auf":["Du lernst oder planst vorher, damit du bereit bist.","Verb mit Präposition: sich vorbereiten auf + Akkusativ.","vor + bereit: Du wirst vorher bereit."],
+"der Wortschatz":["Alle Wörter, die du kennst.","Typisch: den Wortschatz erweitern.","Jedes neue Wort ist ein kleiner Schatz."],
+"das Redemittel":["Ein fester Satzteil für eine Situation, zum Beispiel für eine höfliche Bitte.","In Schreiben und Sprechen brauchst du passende Redemittel.","Rede + Mittel: ein Mittel, um zu reden."],
+"korrigieren":["Du suchst Fehler und machst sie richtig.","Texte, Fehler oder Rechnungen korrigieren.","korrigieren klingt wie korrekt: richtig."],
+"darauf hinweisen":["Du sagst etwas Wichtiges, damit die andere Person es nicht vergisst.","Sehr typisch und formell: hinweisen auf + Akkusativ. Danach oft dass-Satz.","hin + weisen: mit dem Finger auf etwas zeigen."],
+"der Konnektor":["Ein kleines Wort, das zwei Sätze verbindet.","Beispiele für B2: deshalb, obwohl, dennoch, sodass.","Konnektor klingt wie connect: verbinden."],
+"die Frist":["Bis zu diesem Tag musst du etwas tun.","Typisch: eine Frist einhalten, verlängern oder verpassen.","Nach der Frist ist Schluss."],
+"die Ware":["Das Produkt, das du kaufst.","Formell: die Ware erhalten oder zurückschicken.","Ware ist verwandt mit dem englischen wares: Dinge zum Verkauf."],
+"die Marke":["Der Name der Firma auf einem Produkt, zum Beispiel Lenovo.","Brand ist Englisch. Auf Deutsch sagt man Marke.","Markenzeichen: das Zeichen auf dem Produkt."],
+"der Hersteller":["Die Firma, die ein Produkt macht.","Hersteller produziert, Händler verkauft.","herstellen = machen: Der Hersteller stellt es her."],
+"erhalten":["Du bekommst etwas.","Formeller als bekommen: eine Lieferung erhalten.","er + halten: Jetzt hältst du es in der Hand."],
+"feststellen":["Du merkst etwas, und es ist sicher.","Sehr typisch in Beschwerden: Ich habe festgestellt, dass … Trennbar: Ich stelle fest.","fest + stellen: Eine Tatsache steht fest."],
+"verwechseln":["Du nimmst A, aber es ist B.","Nicht missverstehen: verwechseln heißt A und B durcheinanderbringen.","ver + wechseln: falsch gewechselt."],
+"inakzeptabel":["Das kann man nicht akzeptieren.","Stark, aber höflich genug für formelle Beschwerden.","in- am Anfang heißt nicht: inakzeptabel = nicht akzeptabel."],
+"erstatten":["Du bekommst dein Geld zurück.","Formell: den Kaufpreis erstatten. Im Alltag: zurückzahlen.","Das Geld geht zurück an seinen Platz."],
+"der Betreff":["Die Überschrift einer E-Mail: Worum geht es?","Im Betreff stehen Thema und Nummer, zum Beispiel Beschwerde, Bestellnummer.","betreffen = es geht um: Worum geht es?"],
+"umsetzen":["Du machst einen Plan oder eine Idee wirklich.","Typisch im Beruf: Pläne, Maßnahmen, Vorschläge umsetzen.","um + setzen: Du setzt eine Idee in die Praxis um."],
+"einfügen":["Du setzt etwas in einen Text oder eine Datei hinein.","Am Computer: Text oder Tabelle einfügen. Trennbar: Ich füge es ein.","ein + fügen: etwas in die Fuge hineinlegen."],
+"vollständig":["Es fehlt nichts.","In Anträgen: Die Unterlagen müssen vollständig sein.","Es ist voll: Nichts fehlt."],
+"die Wiederholung":["Du machst etwas noch einmal.","Beim Lernen wichtig. Das Verb ist wiederholen.","wieder + holen: noch einmal holen."],
+"auf einen Blick":["Du siehst alles sofort, ohne lange zu suchen.","Typisch für Übersichten, Tabellen und Berichte.","Ein Blick ist ein kurzer Moment zum Schauen."],
+"hervorheben":["Du machst etwas besonders sichtbar oder wichtig.","Trennbar: Ich hebe es hervor. Typisch: Punkte farbig hervorheben.","hervor + heben: nach vorn heben."],
+"sichtbar":["Man kann es sehen.","Gegenteil: unsichtbar. Typisch: gut sichtbar, nicht mehr sichtbar.","sicht = sehen: Man kann es sehen."],
+"in dieser Hinsicht":["In diesem Punkt.","Formell: in dieser Hinsicht, in jeder Hinsicht.","Hin + Sicht: wohin man schaut."],
+"die Schaltfläche":["Ein Feld auf dem Bildschirm, das man antippt.","Computersprache: auf die Schaltfläche klicken. Alltag: Button oder Knopf.","Schalt = schalten: Mit der Fläche schaltest du etwas ein."],
+"nützlich":["Es hilft dir.","Typisch: nützlich sein, nützliche Tipps. Verwandt: der Nutzen.","nutz = Nutzen: Es bringt dir etwas."],
+"die Auswahl":["Mehrere Möglichkeiten, aus denen du wählst.","Typisch: zur Auswahl stehen, eine Auswahl treffen.","aus + wählen: aus mehreren etwas wählen."],
+"zurücksetzen":["Du stellst etwas wieder auf den Anfang.","Am Computer: Einstellungen oder Passwort zurücksetzen. Trennbar: Ich setze es zurück.","zurück + setzen: wieder an den alten Platz setzen."],
+"beherrschen":["Du kannst es sehr gut und sicher.","Typisch: eine Sprache oder eine Technik beherrschen.","Du bist der Chef über das Wort."],
+"rückgängig machen":["Du machst etwas wieder weg, was du gerade getan hast.","Typisch am Computer: eine Änderung rückgängig machen.","rück + gängig: den Weg zurückgehen."],
+"aus Versehen":["Du hast es nicht mit Absicht gemacht.","Typisch für Entschuldigungen: Das ist mir aus Versehen passiert.","Ein Versehen ist ein kleiner Fehler ohne Absicht."],
+"selbsterklärend":["Man versteht es ohne Erklärung.","Typisch für Programme, Schilder und Anleitungen.","selbst + erklären: Es erklärt sich selbst."]};
+const EXTRA2={
+'die Anweisung':'Der Satz fordert dazu auf, den Auftrag des Chefs auszuführen. Eine Anweisung ist ein verbindlicher Befehl oder eine klare Vorgabe im Beruf. Folgen heißt hier: sich daran halten.',
+'hinzufügen':'Der Satz drückt aus, dass ein Dokument um eine Seite ergänzt werden soll. Hinzufügen bedeutet, etwas Neues zu einem bestehenden Ganzen zu ergänzen.',
+'erstellen':'Der Satz berichtet, dass gestern eine Präsentation neu angefertigt wurde. Erstellen benutzt man im Beruf für Dokumente, Berichte oder Pläne, die man von Grund auf neu macht.',
+'bezüglich':'Mit diesem Satz leitet man höflich ein Thema ein, zu dem man noch eine Frage hat. Bezüglich ist formell und verlangt den Genitiv. Es ersetzt Wendungen wie zu oder wegen.',
+'in Bezug auf':'Der Satz verbindet eine Nachfrage mit einem Angebot. In Bezug auf ist eine formelle Alternative zu bezüglich und steht mit dem Akkusativ.',
+'die Beschwerde':'Der Satz ist die Antwort einer Firma auf eine Kundenbeschwerde: Sie verspricht schnelle Bearbeitung. Eine Beschwerde ist eine offizielle Mitteilung, dass etwas nicht in Ordnung war.',
+'die Lieferung':'Der Satz meldet ein Problem: Die Ware ist drei Tage später als vereinbart gekommen. Die Lieferung ist die Zustellung bestellter Ware. Typisch sind Lieferzeit und Lieferverzug.',
+'die Verspätung':'Mit diesem Satz bittet man formell um Entschuldigung für eine zeitliche Verzögerung. Die Verspätung ist der Zeitraum, um den etwas später kommt als geplant.',
+'sich vorbereiten auf':'Der Satz sagt, dass man gezielt für die Prüfung lernt. Sich vorbereiten auf verlangt den Akkusativ. Die Vorbereitung ist die Zeit und Mühe, die man vorher investiert.',
+'der Wortschatz':'Der Satz beschreibt einen Fortschritt: Man kennt immer mehr Wörter. Der Wortschatz ist die Gesamtheit aller Wörter, die jemand verstehen oder benutzen kann.',
+'das Redemittel':'Der Satz sagt, dass ein fester Ausdruck in formellen E-Mails passt. Redemittel sind fertige Formulierungen für typische Situationen, zum Beispiel um zu bitten, zu widersprechen oder sich zu beschweren.',
+'korrigieren':'Mit diesem Satz bittet man höflich darum, Fehler im eigenen Text zu verbessern. Korrigieren heißt, Fehler zu finden und die richtige Version anzugeben.',
+'darauf hinweisen':'Der Satz macht auf eine wichtige Information aufmerksam, hier auf eine Frist, die bald endet. Hinweisen auf steht mit dem Akkusativ und leitet oft einen dass-Satz ein.',
+'der Konnektor':'Der Satz erklärt, wie ein Wort wie deshalb zwei Sätze logisch verbindet. Konnektoren zeigen Gründe, Gegensätze, Folgen oder Bedingungen und sind im B2-Schreiben wichtig.',
+'die Frist':'Der Satz informiert über einen Endtermin, bis zu dem die Anmeldung erledigt sein muss. Eine Frist ist ein festgelegter Zeitraum. Man kann sie einhalten, verlängern oder verpassen.',
+'die Ware':'Der Satz berichtet, dass die bestellte Ware angekommen ist. Die Ware ist ein Produkt, das verkauft wird. Im Geschäftsbrief sagt man oft: die bestellte Ware.',
+'die Marke':'Der Satz nennt den Namen des Herstellers des Laptops. Die Marke ist der bekannte Name eines Produkts oder einer Firma. Im Deutschen vermeidet man hier das englische Brand.',
+'der Hersteller':'Der Satz rät, bei einem Defekt die Firma zu kontaktieren, die das Produkt produziert hat. Hersteller und Händler sind nicht dasselbe: Der Händler verkauft nur.',
+'erhalten':'Der Satz bestätigt formell, dass die Lieferung angekommen ist. Erhalten ist die gehobene Form von bekommen und passt zu Geschäftsbriefen.',
+'feststellen':'Der Satz berichtet, dass man bei der Lieferung ein Problem bemerkt hat: Es fehlt ein Teil. Feststellen bedeutet, etwas zu bemerken und als Tatsache festzuhalten.',
+'verwechseln':'Der Satz warnt davor, zwei Bestellungen versehentlich durcheinanderzubringen. Verwechseln heißt, eine Sache für eine andere zu halten oder sie falsch zuzuordnen.',
+'inakzeptabel':'Der Satz drückt deutlich aus, dass die Verspätung nicht hingenommen wird. Inakzeptabel ist stärker als nicht gut und passt zu einer sachlichen, aber klaren Beschwerde.',
+'erstatten':'Der Satz verspricht, dass der Kunde sein Geld zurückbekommt. Erstatten ist die formelle Form von zurückzahlen und steht oft mit dem Kaufpreis oder den Kosten.',
+'der Betreff':'Der Satz gibt eine Regel für E-Mails: Das Thema soll in wenigen Worten oben stehen. Der Betreff fasst Inhalt und Anlass zusammen, zum Beispiel Beschwerde und Bestellnummer.',
+'umsetzen':'Der Satz drückt einen Plan aus, der bis zum Monatsende in die Praxis überführt werden soll. Umsetzen bedeutet, von der Idee zur tatsächlichen Handlung zu kommen.',
+'einfügen':'Der Satz beschreibt, dass eine Tabelle in ein Dokument eingesetzt werden soll. Einfügen ist trennbar und bedeutet, etwas an einer bestimmten Stelle zu ergänzen.',
+'vollständig':'Der Satz sagt, dass bei den eingereichten Unterlagen etwas fehlt. Vollständig heißt, dass alle erforderlichen Teile vorhanden sind. Das Gegenteil ist unvollständig.',
+'die Wiederholung':'Der Satz erklärt, dass es beim Lernen hilft, etwas mehrmals durchzugehen. Die Wiederholung festigt das Gelernte im Gedächtnis. Das Verb ist wiederholen.',
+'auf einen Blick':'Der Satz sagt, dass eine Tabelle alle Termine übersichtlich und sofort erkennbar zeigt. Auf einen Blick ist eine feste Wendung für eine schnelle, vollständige Übersicht.',
+'hervorheben':'Der Satz drückt aus, dass wichtige Wörter durch Farbe auffallen sollen. Hervorheben bedeutet, etwas optisch oder sprachlich besonders deutlich zu machen.',
+'sichtbar':'Der Satz sagt, dass ein Element nach dem Scrollen aus dem Bildschirm verschwindet. Sichtbar heißt, dass man etwas sehen kann. Das Gegenteil ist unsichtbar.',
+'in dieser Hinsicht':'Der Satz drückt Zustimmung in einem bestimmten Punkt aus. In dieser Hinsicht ist eine formelle Wendung für in diesem Punkt oder was das betrifft.',
+'die Schaltfläche':'Der Satz fordert dazu auf, ein Feld auf dem Bildschirm anzuklicken. Schaltfläche ist der deutsche Fachbegriff für Button.',
+'nützlich':'Der Satz sagt, dass ein Hinweis bei der Prüfungsvorbereitung wirklich hilft. Nützlich bedeutet, dass etwas einen praktischen Vorteil bringt. Das Gegenteil ist nutzlos.',
+'die Auswahl':'Der Satz nennt die Möglichkeiten, zwischen denen man entscheiden kann. Die Auswahl ist die Menge der angebotenen Optionen. Zur Auswahl stehen ist eine feste Wendung.',
+'zurücksetzen':'Der Satz sagt, dass alle Einstellungen wieder auf den Ausgangszustand gebracht werden sollen. Zurücksetzen bedeutet, Änderungen rückgängig zu machen und neu zu beginnen.',
+'beherrschen':'Der Satz sagt, dass man die Redemittel nach drei Wochen sicher anwenden kann. Beherrschen bedeutet, eine Fähigkeit so gut zu können, dass man sie ohne Nachdenken benutzt.',
+'rückgängig machen':'Der Satz drückt den Wunsch aus, die letzte Änderung zurückzunehmen. Rückgängig machen bedeutet, einen Schritt aufzuheben, sodass der frühere Zustand wieder gilt.',
+'aus Versehen':'Der Satz sagt, dass das Löschen nicht geplant war. Aus Versehen drückt aus, dass man einen Fehler ohne Absicht gemacht hat, und klingt höflicher als eine harte Entschuldigung.',
+'selbsterklärend':'Der Satz beschreibt einen Button, den man ohne Anleitung versteht. Selbsterklärend ist ein positives Wort für eine gute, klare Gestaltung.'
+};
+function xtra(d){const x=EXTRA[d[0]];return x?`${EXTRA2[d[0]]?`<p class="tip"><b>Im Satz (B2):</b> ${esc(EXTRA2[d[0]])}</p>`:""}<p class="tip"><b>Einfach erklärt (B1):</b> ${esc(x[0])}</p><p class="tip"><b>B2-Hinweis:</b> ${esc(x[1])}</p><p class="tip"><b>Merkhilfe:</b> ${esc(x[2])}</p>`:""}
+let playTok=0;
+let repN=1,expOn=true,zf='all',grp='w',zsrc='';const Q={items:[],n:0,paused:false};
+const RED0={
+'E-Mail & Brief':{'Einleitung & Bezug':['Bezugnehmend auf Ihr Schreiben vom …','Vielen Dank für Ihre schnelle Rückmeldung.','Ich schreibe Ihnen, weil …'],'Bitte & Aufforderung':['Ich möchte Sie bitten, … zu …','Könnten Sie mir bitte … zusenden?','Ich wäre Ihnen dankbar, wenn Sie … könnten.'],'Beschwerde':['Leider muss ich feststellen, dass …','Ich möchte darauf hinweisen, dass …','Ich erwarte eine Erstattung bis zum …'],'Abschluss':['Ich freue mich auf Ihre Antwort.','Für Rückfragen stehe ich Ihnen gern zur Verfügung.']},
+'Telefonat':{'Anliegen nennen':['Ich rufe an, weil …','Es geht um …','Könnte ich bitte Herrn oder Frau … sprechen?'],'Nachfragen & Klären':['Könnten Sie das bitte wiederholen?','Habe ich Sie richtig verstanden, dass …?','Dürfte ich kurz nachfragen, …?'],'Termin':['Wann würde es Ihnen passen?','Leider kann ich an diesem Tag nicht. Könnten wir auf … ausweichen?']},
+'Meeting':{'Meinung äußern':['Meiner Meinung nach …','Ich bin der Ansicht, dass …','Aus meiner Sicht spricht vieles dafür, dass …'],'Zustimmen & Widersprechen':['Da stimme ich Ihnen zu.','Das sehe ich anders, weil …','Einerseits …, andererseits …'],'Vorschlag & Zusammenfassung':['Ich schlage vor, dass …','Wie wäre es, wenn …','Zusammenfassend lässt sich sagen, dass …']},
+'Präsentation':{'Einstieg & Gliederung':['Ich möchte Ihnen heute … vorstellen.','Mein Vortrag besteht aus drei Teilen.','Zuerst gehe ich auf … ein.'],'Grafik & Zahlen':['Wie Sie auf dieser Folie sehen, …','Die Grafik zeigt, dass … um … Prozent gestiegen ist.','Besonders auffällig ist …'],'Schluss & Fragen':['Vielen Dank für Ihre Aufmerksamkeit.','Haben Sie noch Fragen?','Darauf kann ich gerne näher eingehen.']}
+};
+const RED=[];Object.keys(RED0).forEach(t=>Object.keys(RED0[t]).forEach(u=>RED0[t][u].forEach(r=>RED.push([t,u,r]))));
+function escA(s){return esc(s).replace(/'/g,'&#39;')}
+let redC=[];try{redC=JSON.parse(localStorage.getItem('wb2red')||'[]')}catch(e){}
+function renderR(){
+const v=$('view');$('count').textContent='';window._entryDone=null;window._cnt=null;
+const A=RED.map(x=>({t:x[0],u:x[1],r:x[2],c:-1})).concat(redC.map((x,i)=>({t:x[0],u:x[1],r:x[2],c:i})));
+A.forEach((x,k)=>x.k=k);
+const th=[...new Set(A.map(x=>x.t))],ul=[...new Set(A.map(x=>x.u))],G=[];
+let h=`<div class='row' style='margin:0 0 8px;align-items:center'><b class='tip'>Redemittel nach Thema und Unterthema</b><button class='i' data-i='mode'>i</button><button class='b sm' data-rstop='1'>■ Stopp</button></div>`;
+h+=th.map(t=>{const its=A.filter(x=>x.t===t),us=[...new Set(its.map(x=>x.u))];return `<details class='rth' data-t='${escA(t)}'><summary>${esc(t)} (${its.length})</summary>`+us.map(u=>{const li=its.filter(x=>x.u===u);G.push(li);return `<div class='rtu'><div class='h1'><b>${esc(u)}</b><button class='b sm' data-rg='${G.length-1}'>▶ Unterthema</button></div>`+li.map(x=>`<div class='rrow'><span>${esc(x.r)}</span><span class='rb'><button class='b sm' data-rp='${x.k}'>▶</button>${x.c>=0?`<button class='b sm' data-rdel='${x.c}'>Entfernen</button>`:''}</span></div>`).join('')+`</div>`}).join('')+`</details>`}).join('');
+h+=`<details class='radd' style='margin-top:14px'><summary>Eigenes Redemittel hinzufügen</summary><datalist id='rtl'>${th.map(t=>`<option value='${escA(t)}'>`).join('')}</datalist><datalist id='rul'>${ul.map(u=>`<option value='${escA(u)}'>`).join('')}</datalist><span class='mrow'><input type='text' id='rt' list='rtl' placeholder='Thema, z. B. Telefonat' autocomplete='off'><button class='b sm' data-mic='rt' aria-label='Spracheingabe'></button></span><span class='mrow'><input type='text' id='ru' list='rul' placeholder='Unterthema, z. B. Termin' autocomplete='off'><button class='b sm' data-mic='ru' aria-label='Spracheingabe'></button></span><span class='mrow'><input type='text' id='rr' placeholder='Redemittel' autocomplete='off'><button class='b sm' data-mic='rr' aria-label='Spracheingabe'></button></span><div class='row'><button class='b p' id='rsave'>Speichern</button></div><div class='msg bad' id='rmsg'></div></details>`;
+v.innerHTML=h;
+v.querySelectorAll('[data-rp]').forEach(b=>b.onclick=()=>say(clean(A[+b.dataset.rp].r)));
+v.querySelectorAll('[data-rg]').forEach(b=>b.onclick=()=>speakSeq(G[+b.dataset.rg].map(x=>({id:'r'+x.k,t:clean(x.r)}))));
+v.querySelectorAll('[data-rstop]').forEach(b=>b.onclick=doStop);
+v.querySelectorAll('[data-rdel]').forEach(b=>b.onclick=()=>sure(b,()=>{redC.splice(+b.dataset.rdel,1);try{localStorage.setItem('wb2red',JSON.stringify(redC))}catch(e){}renderR()}));
+$('rsave').onclick=()=>{const t=$('rt').value.trim(),u=$('ru').value.trim(),r=$('rr').value.trim();if(!t||!u||!r){$('rmsg').textContent='Bitte Thema, Unterthema und Redemittel eingeben.';return}redC.push([t,u,r]);try{localStorage.setItem('wb2red',JSON.stringify(redC))}catch(e){}renderR();v.querySelectorAll('details.rth').forEach(d=>{if(d.dataset.t===t)d.open=true})};
+}
+const MT=[
+{t:'Sich und den Beruf vorstellen',q:['Was machst du beruflich, und seit wann?','Welche Ausbildung und Erfahrung hast du?','Was sind deine Stärken und deine Ziele?'],r:['Ich arbeite seit … als …','Zu meinen Aufgaben gehört …','Besonders gut kann ich …','Mein Ziel ist es, …']},
+{t:'Arbeitsalltag, Arbeitszeit und Homeoffice',q:['Wie sieht dein typischer Arbeitstag aus?','Welche Vor- und Nachteile hat Homeoffice?','Wie wichtig sind flexible Arbeitszeiten?'],r:['Einerseits …, andererseits …','Ein großer Vorteil ist, dass …','Ein Nachteil besteht darin, dass …','Meiner Meinung nach …']},
+{t:'Kommunikation im Team und mit Kunden',q:['Wann ist ein Meeting sinnvoll, wann reicht eine E-Mail?','Wie gehst du mit Missverständnissen um?','Wie bleibst du mit Kunden freundlich und klar?'],r:['Ich halte es für sinnvoll, …','Damit es keine Missverständnisse gibt, …','Ich würde vorschlagen, dass …','Könnten wir kurz klären, …']},
+{t:'Beschwerden und Konflikte lösen',q:['Wie reagierst du auf eine Beschwerde?','Wie bleibst du bei Konflikten sachlich?','Welche Lösung bietest du an?'],r:['Ich verstehe Ihren Ärger.','Dafür möchte ich mich entschuldigen.','Als Lösung biete ich Ihnen … an.','Ich werde mich darum kümmern, dass …']},
+{t:'Digitalisierung und künstliche Intelligenz',q:['Welche digitalen Werkzeuge nutzt du bei der Arbeit?','Welche Chancen und Risiken siehst du?','Wie verändert sich dein Beruf?'],r:['Dank … lassen sich Aufgaben schneller erledigen.','Ein Risiko besteht darin, dass …','Ich gehe davon aus, dass …','Es ist wichtig, dass man …']},
+{t:'Weiterbildung und Karriere',q:['Welche Weiterbildung planst du?','Wie wichtig sind Aufstiegschancen?','Was erwartest du von einem Arbeitgeber?'],r:['Ich möchte mich weiterbilden, um …','Dafür kommt … infrage.','Ausschlaggebend ist für mich, dass …','In fünf Jahren sehe ich mich als …']},
+{t:'Gesundheit, Stress und Work-Life-Balance',q:['Was belastet dich bei der Arbeit?','Wie sorgst du für einen Ausgleich?','Was sollte ein Betrieb für die Gesundheit tun?'],r:['Um Stress abzubauen, …','Es kommt darauf an, dass …','Der Arbeitgeber sollte dafür sorgen, dass …','Ich lege Wert auf …']},
+{t:'Nachhaltigkeit im Unternehmen',q:['Was tut dein Betrieb für den Umweltschutz?','Welche Maßnahmen findest du sinnvoll?','Wer ist verantwortlich: die Firma oder jeder Einzelne?'],r:['Ich finde es wichtig, dass …','Zum Beispiel könnte man …','Man sollte darauf achten, dass …','Das lässt sich verbessern, indem …']}
+];
+function renderM(){
+const v=$('view');$('count').textContent='';window._entryDone=null;window._cnt=null;
+let st={};try{st=JSON.parse(localStorage.getItem('wb2mt')||'{}')}catch(e){}
+const sv=()=>{try{localStorage.setItem('wb2mt',JSON.stringify(st))}catch(e){}};
+const nd=()=>MT.filter((_,i)=>st['d'+i]).length;
+v.innerHTML=`<div class='row' style='margin:0 0 6px;align-items:center'><b class='tip'>8 Themen für die mündliche Prüfung</b><button class='i' data-i='mode'>i</button></div><p class='tip'>Vorbereitet: <b id='mcnt'>${nd()}</b> von ${MT.length}. Das ist ein Vorschlag. Die genaue Themenliste hängt von deiner Prüfung und deinem Kurs ab.</p>`+MT.map((m,i)=>`<details class='rth'><summary>${i+1}. ${esc(m.t)}</summary><div class='tip'><b>Das solltest du sagen können:</b></div><ul class='ml'>${m.q.map(q=>`<li>${esc(q)}</li>`).join('')}</ul><div class='tip'><b>Nützliche Redemittel:</b></div>${m.r.map((r,j)=>`<div class='rrow'><span>${esc(r)}</span><span class='rb'><button class='b sm' data-mp='${i}:${j}'>▶</button></span></div>`).join('')}<textarea data-mn='${i}' rows='3' placeholder='Meine Notizen (Stichpunkte)'>${esc(st['n'+i]||'')}</textarea><label class='tip'><input type='checkbox' data-md='${i}'${st['d'+i]?' checked':''}> Vorbereitet</label></details>`).join('');
+v.querySelectorAll('[data-mp]').forEach(b=>b.onclick=()=>{const p=b.dataset.mp.split(':');say(clean(MT[+p[0]].r[+p[1]]))});
+v.querySelectorAll('[data-mn]').forEach(t=>t.oninput=()=>{st['n'+t.dataset.mn]=t.value;sv()});
+v.querySelectorAll('[data-md]').forEach(c=>c.onchange=()=>{st['d'+c.dataset.md]=c.checked;sv();$('mcnt').textContent=nd()});
+}
+function stOf(k){const v=done[k];return v===true?'g':(v||'')}
+function setSt(k,s){if(s)done[k]=s;else delete done[k];save()}
+function hid(k){const s=stOf(k);return ['l','b','x'].includes(s)}
+let zt='r';const ZN={r:'Schwer',o:'Mittel',g:'Grün',l:'Gelernt',b:'Beherrscht'};const ZL={r:'<span class=dot-r>●</span> Schwer',o:'<span class=dot-o>●</span> Mittel',g:'<span class=dot-g>●</span> Grün',l:'✓ Gelernt',b:'★ Beherrscht'};function zcnt(k){return BASE.concat(custom).filter(x=>stOf(x[0])===k).length+FEHLER.filter(f=>stOf('F:'+f[0])===k).length}
+function renderD(){if(zsrc){renderH();return}renderZ()}
+function renderZ(){
+const v=$('view');$('count').textContent='';
+const cw=k=>BASE.concat(custom).filter(x=>stOf(x[0])===k).length,cf=k=>FEHLER.filter(f=>stOf('F:'+f[0])===k).length;
+v.innerHTML=`<div class='row' style='margin:0 0 8px;align-items:center'><b class='tip'>Wort&amp;Satz&amp;Korrektur-Zonen</b><button class='i' data-i='zonen'>i</button></div>`+Object.keys(ZN).map(k=>`<button class='b zcard' data-zs='${k}'><span>${ZL[k]}</span><span class='tip'>Wörter ${cw(k)} · Korrekturen ${cf(k)}</span></button>`).join('');
+v.querySelectorAll('[data-zs]').forEach(b=>b.onclick=()=>{zt=b.dataset.zs;zsrc=zt;renderH()});
+}
+function renderD0b(){
+const v=$('view'),Z=[['r','<span class=dot-r>●</span> Schwer'],['o','<span class=dot-o>●</span> Mittel'],['g','<span class=dot-g>●</span> Grün'],['l','✓ Gelernt'],['b','★ Beherrscht']];
+const cnt=s=>Object.keys(done).filter(k=>stOf(k)===s).length;
+$('count').textContent='';
+const ks=Object.keys(done).filter(k=>stOf(k)===zt);
+v.innerHTML=`<div class='row' style='margin:0 0 6px'>${Z.map(z=>`<button class='b sm${zt===z[0]?' p':''}' data-zt='${z[0]}'>${z[1]} (${cnt(z[0])})</button>`).join('')}<button class='i' data-i='zonen'>i</button></div>`+(ks.length?`<div class='row' style='margin:0 0 6px'><button class='b sm p' data-listen='1'>▶ Hören</button><button class='b sm' data-back='1'>Alle zurückholen (${ks.length})</button></div>`:'')+(ks.length?ks.map((k,n)=>`<div class='fx'><b>${esc(k.replace(/^F:/,''))}</b><div class='row' style='margin-top:6px'><button class='b sm p' data-mv='${n}:x'>↩ Zurückholen</button>${Z.filter(z=>z[0]!==zt).map(z=>`<button class='b sm' data-mv='${n}:${z[0]}'>${z[1]}</button>`).join('')}</div></div>`).join(''):`<p class='tip'>In dieser Zone ist noch nichts.</p>`);
+v.querySelectorAll('[data-zt]').forEach(b=>b.onclick=()=>{zt=b.dataset.zt;renderD()});
+v.querySelectorAll('[data-back]').forEach(b=>b.onclick=()=>{ks.forEach(k=>delete done[k]);save();renderD()});
+v.querySelectorAll('[data-listen]').forEach(b=>b.onclick=()=>{zsrc=zt;mode='hoerliste';grp=ks.some(k=>k.slice(0,2)!=='F:')?'w':'f';document.querySelectorAll('#tabs button').forEach(x=>x.setAttribute('aria-pressed',x.dataset.m==='hoerliste'));render();window.scrollTo({top:0,behavior:'smooth'})});
+v.querySelectorAll('[data-mv]').forEach(b=>b.onclick=()=>{const[n,s]=b.dataset.mv.split(':');setSt(ks[n],s==='x'?'':s);renderD()});
+}
+function lamp(s){return `<span class='lamp'><i class='r${s==='r'?' on':''}'></i><i class='o${s==='o'?' on':''}'></i><i class='g${s==='g'?' on':''}'></i></span>`}
+function sure(b,fn){if(b.dataset.arm){clearTimeout(b._t);b.dataset.arm='';b.innerHTML=b.dataset.orig;fn()}else{b.dataset.orig=b.innerHTML;b.dataset.arm='1';b.textContent=(b.dataset.sl||'Sicher?');b._t=setTimeout(()=>{b.dataset.arm='';b.innerHTML=b.dataset.orig},2500)}}
+function build(es,r){const o=[];es.forEach(x=>{for(let k=0;k<r;k++)x.t.forEach(q=>o.push({id:x.id,t:q.t,g:q.g}))});return o}
+function rowBtns(){const c=Q.items.length?Q.items[Math.min(Q.n,Q.items.length-1)].id:'';document.querySelectorAll('[data-p]').forEach(b=>{b.textContent=(c&&!Q.paused&&b.dataset.p===c)?'II':'▶'})}
+function updPause(){rowBtns();const b=document.getElementById('pz');if(!b)return;b.textContent='II';b.classList.toggle('p',Q.paused);b.title=Q.paused?'Weiter':'Pause';b.disabled=!Q.items.length}
+function runQ(){
+const tok=++playTok;try{speechSynthesis.cancel()}catch(e){}
+Q.paused=false;updPause();
+const go=()=>{
+if(tok!==playTok)return;
+if(Q.n>=Q.items.length){mark('');Q.items=[];Q.n=0;window._read=new Set();updPause();if(window._cnt)window._cnt();return}
+const it=Q.items[Q.n];mark(it.id);
+try{const u=mkUtt(it.t);
+let gotB=false,tms=[];
+const clr=()=>{tms.forEach(clearTimeout);tms=[]};
+u.onboundary=e=>{if(tok!==playTok)return;if(e.name&&e.name!=='word')return;gotB=true;clr();lite(it.g,e.charIndex)};
+u.onstart=()=>{if(tok!==playTok)return;lite(it.g,0);tms.push(setTimeout(()=>{if(!gotB&&tok===playTok)estLite(it.g,it.t,tok,tms)},700))};
+u.onend=()=>{clr();if(tok!==playTok)return;Q.n++;const nx=Q.items[Q.n];if((!nx||nx.id!==it.id)&&window._entryDone)window._entryDone(it.id);setTimeout(go,450)};
+u.onerror=()=>{if(tok!==playTok)return;Q.n++;setTimeout(go,100)};
+speechSynthesis.speak(u)}catch(e){}
+};
+setTimeout(go,150);
+}
+function speakSeq(items){Q.items=items;Q.n=0;window._read=new Set();if(window._cnt)window._cnt();runQ()}
+function doPause(){if(Q.paused){runQ();return}if(!Q.items.length)return;playTok++;try{speechSynthesis.cancel()}catch(e){}Q.paused=true;updPause()}
+function doStop(){playTok++;try{speechSynthesis.cancel()}catch(e){}Q.items=[];Q.n=0;Q.paused=false;window._read=new Set();mark('');updPause();if(window._cnt)window._cnt()}
+function clean(t){return t.replace(/ \/ /g,', oder ').replace(/…/g,'').trim()}
+function mark(id){rowBtns();document.querySelectorAll('.hr').forEach(r=>r.classList.toggle('now',r.dataset.id===id));const r=id&&document.querySelector(`.hr[data-id='${id}']`);if(r){const dt=r.querySelector('details');if(dt)dt.open=true;const bar=document.querySelector('.sticky');const off=(bar?bar.getBoundingClientRect().height+(parseFloat(getComputedStyle(bar).top)||0):0)+12;const rc=r.getBoundingClientRect(),bb=bar?bar.getBoundingClientRect().bottom:0;if(rc.top<bb+4||rc.bottom>innerHeight-4)window.scrollTo({top:Math.max(0,rc.top+window.scrollY-off),behavior:'smooth'})}if(!id)lite('',0)}
+function spans(t,g){let o='',last=0;for(const m of t.matchAll(/\S+/g)){o+=esc(t.slice(last,m.index))+`<span class='wd' data-g='${g}' data-s='${m.index}' data-e='${m.index+m[0].length}'>${esc(m[0])}</span>`;last=m.index+m[0].length}return o+esc(t.slice(last))}
+function lite(g,ci){document.querySelectorAll('.wd.on').forEach(s=>s.classList.remove('on'));if(!g)return;const sp=[...document.querySelectorAll(`.wd[data-g='${g}']`)].filter(s=>+s.dataset.s<=ci).pop();if(sp)sp.classList.add('on')}
+function estLite(g,t,tok,tms){let acc=0;for(const m of t.matchAll(/\S+/g)){const at=acc;acc+=(m[0].length+1)/(14*vRate)*1000;const ci=m.index;if(at-700<=0)continue;tms.push(setTimeout(()=>{if(tok===playTok)lite(g,ci)},at-700))}}
+function oldSpeak(items){
+const tok=++playTok;try{speechSynthesis.cancel()}catch(e){}
+let n=0;
+const go=()=>{
+if(tok!==playTok)return;
+if(n>=items.length){mark('');return}
+const it=items[n++];mark(it.id);
+try{const u=new SpeechSynthesisUtterance(it.t);u.lang='de-DE';u.rate=.9;u.onend=()=>setTimeout(go,450);u.onerror=()=>setTimeout(go,100);speechSynthesis.speak(u)}catch(e){}
+};
+go();
+}
+function renderH(){
+const v=$('view'),zk=zf==='n'?'':zf,w=zsrc?BASE.concat(custom).filter(x=>stOf(x[0])===zsrc):all().filter(x=>zf==='all'||stOf(x[0])===zk),F=zsrc?FEHLER.filter(f=>stOf('F:'+f[0])===zsrc&&f[1].charAt(0)!=='('):FEHLER.filter(f=>!hid('F:'+f[0])&&f[1].charAt(0)!=='('&&(zf==='all'||stOf('F:'+f[0])===zk));
+const L=w.map((d,k)=>{const id='w'+k,ex=EXTRA2[d[0]]||(EXTRA[d[0]]||[])[0]||'';return{id,k:d[0],l:d[0],s:d[1],e:ex?{g:id+':2',t:ex}:null,t:[{g:id+':0',t:d[0]},{g:id+':1',t:d[1]}]}}).concat(F.map((f,k)=>{const id='f'+k,c=clean(f[1]);return{id,k:'F:'+f[0],fw:f[0],fg:f[2],l:c,s:'',e:null,t:[{g:id+':0',t:c}]}}));
+const nW=L.filter(x=>x.id[0]==='w').length,nF=L.length-nW;if(zsrc){if(grp==='w'&&!nW&&nF)grp='f';else if(grp==='f'&&!nF&&nW)grp='w'}const LG=L.filter(x=>x.id[0]===grp);$('count').textContent=LG.length+' Einträge';
+const row=x=>`<div class='fx hr' data-id='${x.id}'><div class='h1'><label><input type='checkbox' data-c='${x.id}'> <b>${spans(x.l,x.id+':0')}</b></label><span class='rb'>${zsrc==='b'?DEL(x):''}<button class='b tl' data-tl='${x.id}' aria-label='Ampel: Schwierigkeit einstellen'>${lamp(stOf(x.k))}</button><button class='b' data-p='${x.id}' aria-label='Anhören'>▶</button></span></div><div class='pick'><button class='b pl r' data-m2='${x.id}' data-v='r'>Schwer</button><button class='b pl o' data-m2='${x.id}' data-v='o'>Mittel</button><button class='b pl g' data-m2='${x.id}' data-v='g'>Leicht</button>${zsrc?`<button class='b pl' data-m2='${x.id}' data-v='l'>✓ Gelernt</button><button class='b pl' data-m2='${x.id}' data-v='b'>★ Beherrscht</button>`:''}<span class='ai'><button class='b pl' data-m2='${x.id}' data-v=''>${zsrc?'↩ Zurückholen':'Aus'}</button><button class='i' data-i='pick'>i</button></span></div>${x.s?`<div class='tip'>${spans(x.s,x.id+':1')}</div>`:''}${x.e?`<div class='tip'><b>Im Satz (B2):</b> ${spans(x.e.t,x.e.g)}</div>`:''}</div>`;
+const DEL=x=>`<button class='b sm' data-del='${x.id}'>Entfernen</button>`;
+const rowF=x=>`<div class='fx hr' data-id='${x.id}'><div class='h1'><label><input type='checkbox' data-c='${x.id}'> <b class='bad'><s>${esc(x.fw)}</s></b></label><span class='rb'>${zsrc==='b'?DEL(x):''}<button class='b tl' data-tl='${x.id}' aria-label='Ampel: Schwierigkeit einstellen'>${lamp(stOf(x.k))}</button><button class='b' data-p='${x.id}' aria-label='Anhören'>▶</button></span></div><div class='pick'><button class='b pl r' data-m2='${x.id}' data-v='r'>Schwer</button><button class='b pl o' data-m2='${x.id}' data-v='o'>Mittel</button><button class='b pl g' data-m2='${x.id}' data-v='g'>Leicht</button>${zsrc?`<button class='b pl' data-m2='${x.id}' data-v='l'>✓ Gelernt</button><button class='b pl' data-m2='${x.id}' data-v='b'>★ Beherrscht</button>`:''}<span class='ai'><button class='b pl' data-m2='${x.id}' data-v=''>${zsrc?'↩ Zurückholen':'Aus'}</button><button class='i' data-i='pick'>i</button></span></div><details><summary>Lösung zeigen</summary><div class='ok'><b>${spans(x.l,x.id+':0')}</b></div><div class='tip'>${esc(x.fg)}</div></details></div>`;
+v.innerHTML=`<div class='sticky'><div class='row bar'><button class='b p' id='pa' title='Alles abspielen'>▶ Alles</button><button class='b' id='pz' title='Pause'>II</button><button class='b' id='st' title='Stopp'>■</button><select id='rp' title='Wiederholungen pro Eintrag' style='font:inherit;font-size:13px;padding:6px 6px;width:54px;text-align:center;-webkit-appearance:none;appearance:none;border-radius:8px;background:var(--card);color:var(--ink);border:1px solid var(--line)'>${[1,2,3,4,5,10].map(n=>`<option value='${n}'${n===repN?' selected':''}>↻ ${n}x</option>`).join('')}</select><button class='i' data-i='bar'>i</button></div><div class='msg bad' id='hm'></div><div class='row seg2' style='margin:6px 0 0'><button class='b${grp==='w'?' p':''}' data-g='w'>Wort&amp;Satz (<span data-cg='w'>${nW}</span>)</button><button class='i' data-i='gw'>i</button><button class='b${grp==='f'?' p':''}' data-g='f'>Korrektur (<span data-cg='f'>${nF}</span>)</button><button class='i' data-i='gf'>i</button></div></div><div class='row' style='margin:8px 0 0;align-items:center'><label class='tip' title='Erklärung mitlesen'><input type='checkbox' id='ex'${expOn?' checked':''}> Erkl.</label><button class='b sm' data-all='${grp}'>✓ Alle</button><button class='b sm' data-none='${grp}'>✕ Keine</button><button class='i' data-i='opts'>i</button></div><div id='bulk' class='row' style='display:none;margin:8px 0 0;align-items:center'></div>${zsrc?`<div class='row' style='margin:10px 0 0;align-items:center'><button class='b sm' data-zback='1'>‹ Zurück</button><button class='b sm p' data-zs='${zsrc}'>${ZL[zsrc]} (${zcnt(zsrc)})</button><button class='i' data-i='zonen'>i</button></div>`:(mode==='hoerliste'?`<div class='row' style='margin:10px 0 0;align-items:center'><b class='tip'>Wort&amp;Satz&amp;Korrektur-Zonen</b><button class='i' data-i='zonen'>i</button></div><div class='row' style='margin:6px 0 0'>${Object.keys(ZN).map(k=>`<button class='b sm' data-zs='${k}'>${ZL[k]} (${zcnt(k)})</button>`).join('')}</div>`:'')}<div class='row' style='margin:10px 0 0${zsrc?';display:none':''}'><button class='b sm${zf==='all'?' p':''}' data-z='all'>Alle</button><button class='b sm${zf==='n'?' p':''}' data-z='n'>Neu</button><button class='b sm${zf==='r'?' p':''}' data-z='r' aria-label='Schwer'><span class=dot-r>●</span>${zf==='r'?' Schwer':''}</button><button class='b sm${zf==='o'?' p':''}' data-z='o' aria-label='Mittel'><span class=dot-o>●</span>${zf==='o'?' Mittel':''}</button><button class='b sm' data-go='g' aria-label='Zone Grün'><span class=dot-g>●</span></button><button class='i' data-i='chips'>i</button></div>`+LG.map(x=>x.fw?rowF(x):row(x)).join('');
+const flat=a=>build(a.map(x=>({id:x.id,t:expOn&&x.e?x.t.concat([x.e]):x.t})),repN);
+$('pa').onclick=()=>{$('hm').textContent='';const c=sel();speakSeq(flat(c.length?L.filter(x=>c.includes(x.id)):LG))};
+const sel=()=>[...v.querySelectorAll('[data-c]')].filter(b=>b.checked).map(b=>b.dataset.c);const BK=[['r','<span class=dot-r>●</span> Schwer'],['o','<span class=dot-o>●</span> Mittel'],['g','<span class=dot-g>●</span> Grün'],['l','✓ Gelernt'],['b','★ Beherrscht'],['','↩ Neu']];
+const bulkMove=k=>{const ids=sel(),its=L.filter(x=>ids.includes(x.id)),olds=its.map(x=>[x.k,stOf(x.k)]);its.forEach(x=>setSt(x.k,k));renderH();const h=$('hm');h.className='msg';h.innerHTML=its.length+' Einträge verschoben. <button class="b sm" id="un2">Rückgängig</button>';$('un2').onclick=()=>{olds.forEach(o=>setSt(o[0],o[1]));renderH()};clearTimeout(window._ut);window._ut=setTimeout(()=>{h.innerHTML=''},8000)};
+const upd=()=>{const n=sel().length;$('pa').textContent=n?'▶ Auswahl ('+n+')':'▶ Alles';const bk=$('bulk');if(!bk)return;if(!n){bk.style.display='none';bk.innerHTML='';return}bk.style.display='flex';bk.innerHTML='<b class=tip>Auswahl ('+n+') verschieben:</b>'+BK.filter(z=>!zsrc||z[0]!==zsrc).map(z=>`<button class='b sm' data-sl='Sicher? (${n})' data-bk='${z[0]}'>${z[1]}</button>`).join('');bk.querySelectorAll('[data-bk]').forEach(b=>b.onclick=()=>sure(b,()=>bulkMove(b.dataset.bk)))};v.querySelectorAll('[data-c]').forEach(b=>b.onchange=upd);
+$('st').onclick=doStop;$('pz').onclick=doPause;$('rp').onchange=e=>{repN=+e.target.value};$('ex').onchange=e=>{expOn=e.target.checked};updPause();
+v.querySelectorAll('[data-all]').forEach(b=>b.onclick=()=>{v.querySelectorAll(`[data-c^='${b.dataset.all}']`).forEach(c=>c.checked=true);upd()});v.querySelectorAll('[data-none]').forEach(b=>b.onclick=()=>{v.querySelectorAll(`[data-c^='${b.dataset.none}']`).forEach(c=>c.checked=false);upd()});
+v.querySelectorAll('[data-fold]').forEach(b=>b.onclick=()=>{const k=b.dataset.fold,hide=b.textContent==='▾';v.querySelectorAll(`.hr[data-id^='${k}']`).forEach(r=>r.style.display=hide?'none':'');b.textContent=hide?'▸':'▾'});
+v.querySelectorAll('[data-p]').forEach(b=>b.onclick=()=>{if(Q.items.length&&Q.items[Math.min(Q.n,Q.items.length-1)].id===b.dataset.p){doPause();return}speakSeq(flat(L.filter(x=>x.id===b.dataset.p)))});
+v.querySelectorAll('[data-pz]').forEach(b=>b.onclick=doPause);
+v.querySelectorAll('[data-st]').forEach(b=>b.onclick=doStop);
+v.querySelectorAll('[data-m2]').forEach(b=>b.onclick=()=>{const x=L.find(y=>y.id===b.dataset.m2);if(!x)return;done[x.k]=true;save();b.closest('.hr').remove();L.splice(L.indexOf(x),1);upd();$('count').textContent=L.length+' Einträge';const h=$('hm');h.className='msg';h.innerHTML='In „Gelernt“ verschoben. <button class="b sm" id="un">Rückgängig</button>';$('un').onclick=()=>{delete done[x.k];save();renderH()};clearTimeout(window._ut);window._ut=setTimeout(()=>{h.innerHTML=''},7000)});
+const undo=(k,old)=>{const h=$('hm');h.className='msg';h.innerHTML='Verschoben. <button class="b sm" id="un">Rückgängig</button> <button class="b sm" id="zg">Zur Zone Grün</button>';$('un').onclick=()=>{setSt(k,old);renderH()};$('zg').onclick=()=>goZone('g');clearTimeout(window._ut);window._ut=setTimeout(()=>{h.innerHTML=''},7000)};
+v.querySelectorAll('[data-m2]').forEach(b=>b.onclick=()=>{const x=L.find(y=>y.id===b.dataset.m2);if(!x)return;const s=b.dataset.v,old=stOf(x.k),row=b.closest('.hr');if(s==='g'){setSt(x.k,'g');row.remove();L.splice(L.indexOf(x),1);upd();$('count').textContent=L.length+' Einträge';undo(x.k,old)}else{const nv=old===s?'':s;setSt(x.k,nv);row.querySelectorAll('[data-m2]').forEach(c=>c.classList.toggle('on',c.dataset.v===nv))}});
+v.querySelectorAll('[data-z]').forEach(b=>b.onclick=()=>{zf=b.dataset.z;renderH()});
+v.querySelectorAll('[data-tl]').forEach(b=>b.onclick=()=>{const p=b.closest('.hr').querySelector('.pick');p.style.display=p.style.display==='flex'?'none':'flex'});
+v.querySelectorAll('[data-m2]').forEach(b=>b.onclick=()=>{const x=L.find(y=>y.id===b.dataset.m2);if(!x)return;const s=b.dataset.v,old=stOf(x.k),row=b.closest('.hr');const go=()=>{if(s==='g'){setSt(x.k,'g');row.remove();L.splice(L.indexOf(x),1);window._tot[x.id[0]]--;window._cnt();upd();$('count').textContent=L.length+' Einträge';undo(x.k,old)}else{setSt(x.k,s);row.querySelector('.tl').innerHTML=lamp(s);row.querySelector('.pick').style.display='none'}};if(s==='g')sure(b,go);else go()});
+v.querySelectorAll('[data-go]').forEach(b=>b.onclick=()=>goZone(b.dataset.go));
+v.querySelectorAll('[data-g]').forEach(b=>b.onclick=()=>{grp=b.dataset.g;renderH()});
+v.querySelectorAll('[data-del]').forEach(b=>b.onclick=()=>{const x=L.find(y=>y.id===b.dataset.del);if(!x)return;sure(b,()=>{const old=stOf(x.k);setSt(x.k,'x');b.closest('.hr').remove();L.splice(L.indexOf(x),1);window._tot[x.id[0]]--;window._cnt();upd();undo(x.k,old);v.querySelectorAll('[data-zs]').forEach(zb=>{zb.innerHTML=ZL[zb.dataset.zs]+' ('+zcnt(zb.dataset.zs)+')'})})});
+L.forEach(x=>{const r=v.querySelector(`.hr[data-id='${x.id}']`);if(r){r.dataset.st=stOf(x.k)||'n';r.querySelectorAll('.pl').forEach(p=>p.classList.toggle('on',!!stOf(x.k)&&p.dataset.v===stOf(x.k)))}});window._tot={w:nW,f:nF};window._cnt=()=>{const rd=window._read||new Set();['w','f'].forEach(g=>{const el=v.querySelector(`[data-cg='${g}']`);if(el)el.textContent=window._tot[g]-[...rd].filter(i=>i[0]===g).length})};window._entryDone=id=>{const c=v.querySelector(`[data-c='${id}']`);if(c){c.checked=false;upd()}(window._read=window._read||new Set()).add(id);window._cnt()};
+v.querySelectorAll('[data-zs]').forEach(b=>b.onclick=()=>{zt=b.dataset.zs;zsrc=zt;playTok++;try{speechSynthesis.cancel()}catch(e){}Q.items=[];Q.n=0;Q.paused=false;renderH()});
+v.querySelectorAll('[data-zback]').forEach(b=>b.onclick=()=>{zsrc='';playTok++;try{speechSynthesis.cancel()}catch(e){}Q.items=[];Q.n=0;Q.paused=false;render()});
+v.querySelectorAll('[data-m2]').forEach(b=>b.onclick=()=>{const x=L.find(y=>y.id===b.dataset.m2);if(!x)return;const s=b.dataset.v,old=stOf(x.k),row=b.closest('.hr');if(s===old){const t0=b.innerHTML;b.textContent='Du bist hier!';setTimeout(()=>{b.innerHTML=t0},1500);return}const go=()=>{const leaves=zsrc?s!==zsrc:['l','b','x'].includes(s);setSt(x.k,s);if(leaves){row.remove();L.splice(L.indexOf(x),1);window._tot[x.id[0]]--;window._cnt();upd();$('count').textContent=L.filter(y=>y.id[0]===grp).length+' Einträge';undo(x.k,old);v.querySelectorAll('[data-zs]').forEach(zb=>{zb.innerHTML=ZL[zb.dataset.zs]+' ('+zcnt(zb.dataset.zs)+')'})}else{row.querySelector('.tl').innerHTML=lamp(s);row.querySelector('.pick').style.display='none';row.dataset.st=s||'n';row.querySelectorAll('.pl').forEach(p=>p.classList.toggle('on',!!s&&p.dataset.v===s))}};sure(b,go)});
+}
+function gapOf(s,k){const j=s.toLowerCase().indexOf(k.toLowerCase());return j<0?s:s.slice(0,j)+"_____"+s.slice(j+k.length)}
+function okErkl(a,d){return a===strip(d[0])||a===strip(d[0].replace(/^(der|die|das|sich)\s+/i,""))}
+let custom=[];try{custom=JSON.parse(localStorage.getItem("wb2c")||"[]")}catch(e){}
+let known={};try{known=JSON.parse(localStorage.getItem("wb2k")||"{}")}catch(e){}
+let done={};try{done=JSON.parse(localStorage.getItem("wb2d")||"{}")}catch(e){}
+const all=()=>BASE.concat(custom).filter(x=>{const s=stOf(x[0]);return !['l','b','x'].includes(s)});
+let mode="karte",i=0,flipped=false,state="ask";
+const $=id=>document.getElementById(id);
+const save=()=>{try{localStorage.setItem("wb2k",JSON.stringify(known));localStorage.setItem("wb2c",JSON.stringify(custom));localStorage.setItem("wb2d",JSON.stringify(done))}catch(e){}};
+let vRate=0.9,vName="";try{vRate=+(localStorage.getItem("wb2r")||0.9);vName=localStorage.getItem("wb2v")||""}catch(e){}
+function mkUtt(t){const u=new SpeechSynthesisUtterance(t);u.lang="de-DE";u.rate=vRate;try{const v=speechSynthesis.getVoices().find(x=>x.voiceURI===vName||x.name===vName);if(v){u.voice=v;u.lang=v.lang}}catch(e){}return u}
+function say(t){try{speechSynthesis.cancel();speechSynthesis.speak(mkUtt(t))}catch(e){}}
+function esc(s){return s.replace(/[&<>"]/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]))}
+function hl(s,k){const r=new RegExp("("+k.replace(/[.*+?^${}()|[\]\\]/g,"\\$&")+")","i");return esc(s).replace(r,"<mark>$1</mark>")}
+function strip(s){return s.toLowerCase().replace(/[.,!?„“"]/g,"").trim()}
+function render(){
+if(mode!=="hoerliste"){playTok++;try{speechSynthesis.cancel()}catch(e){}Q.items=[];Q.n=0;Q.paused=false}
+$("view").style.display=mode?'':'none';if(!mode){$('count').textContent='';$("doneRow").style.display='none';return}
+$("doneRow").style.display=(['fehler','fertig','hoerliste','red','muend'].includes(mode))?"none":"flex";
+if(mode==="red"){return renderR()}
+if(mode==="muend"){return renderM()}
+if(mode==="hoerliste"){return renderH()}
+if(mode==="fehler"){return renderF()}
+if(mode==="fertig"){return renderD()}
+const w=all();
+if(!w.length){$("doneRow").style.display="none";$("count").textContent="";$("view").innerHTML=`<p class="word">Alles beherrscht!</p><p class="tip">Im Tab Gelernt kannst du Wörter zurückholen.</p>`;return}
+i=i%w.length||0;const d=w[i];state="ask";
+$("dn").onclick=()=>sure($("dn"),()=>{setSt(d[0],'l');flipped=false;render()});
+$("count").textContent=(i%w.length+1)+" von "+w.length+" · gewusst: "+Object.keys(known).filter(k=>known[k]).length;
+const v=$("view");
+if(mode==="karte"){
+v.innerHTML=flipped
+?`<p class="word">${esc(d[0])}</p><p class="ex">${hl(d[1],d[2])}</p>${xtra(d)}<p class="tip">Sprich den Satz laut nach. Dann bewerte dich ehrlich. <button class="i" data-i="mode">i</button></p>
+<div class="row"><button class="b" id="h">Anhören</button><button class="b" id="no">Noch nicht</button><button class="b p" id="yes">Gewusst</button></div>`
+:`<p class="tip">Wie benutzt man dieses Wort? <button class="i" data-i="mode">i</button></p><p class="word">${esc(d[0])}</p><div class="row"><button class="b" id="h">Anhören</button><button class="b p" id="fl">Beispielsatz zeigen</button></div>`;
+}else if(mode==="hoeren"){
+v.innerHTML=`<p class="tip"><b>So geht es:</b> Tippe auf Anhören. Du hörst den ganzen Satz. Unten steht der Satz mit einer Lücke. Schreibe das Wort, das in der Lücke fehlt. <button class="i" data-i="mode">i</button></p><div class="row"><button class="b p" id="h">Ganzen Satz anhören</button></div><p class="ex">${esc(gapOf(d[1],d[2]))}</p>
+<span class="mrow"><input type="text" id="a" placeholder="Fehlendes Wort" autocomplete="off" autocapitalize="off"><button class="b sm" data-mic="a" aria-label="Spracheingabe"></button></span><div class="row"><button class="b p" id="chk">Prüfen</button></div><div class="msg" id="m"></div>`;
+setTimeout(()=>say(d[1]),200);
+}else if(mode==="erkl"){
+const x=EXTRA[d[0]];
+v.innerHTML=`<p class="tip">Welches Wort oder welcher Ausdruck ist gemeint? <button class="i" data-i="mode">i</button></p><p class="ex">${esc(x?x[0]:"Ergänze: "+d[1].replace(d[2],"_____"))}</p><p class="tip">Anfangsbuchstabe: ${esc(d[0].replace(/^(der|die|das|sich)\s+/i,"")[0])}</p>
+<span class="mrow"><input type="text" id="a" placeholder="Wort oder Ausdruck" autocomplete="off" autocapitalize="off"><button class="b sm" data-mic="a" aria-label="Spracheingabe"></button></span><div class="row"><button class="b p" id="chk">Prüfen</button></div><div class="msg" id="m"></div>`;
+}else{
+const gap=esc(d[1]).replace(new RegExp(d[2].replace(/[.*+?^${}()|[\]\\]/g,"\\$&"),"i"),"_____");
+v.innerHTML=`<p class="tip">Welches Wort fehlt? Achte auf die richtige Form. <button class="i" data-i="mode">i</button></p><p class="ex">${gap}</p><p class="tip">Grundform: ${esc(d[0])}</p>
+<span class="mrow"><input type="text" id="a" placeholder="Wort in der richtigen Form" autocomplete="off" autocapitalize="off"><button class="b sm" data-mic="a" aria-label="Spracheingabe"></button></span><div class="row"><button class="b p" id="chk">Prüfen</button><button class="b" id="h">Anhören</button></div><div class="msg" id="m"></div>`;
+}
+const h=$("h");if(h)h.onclick=()=>say(mode==="karte"&&!flipped?d[0]:d[1]);
+const fl=$("fl");if(fl)fl.onclick=()=>{flipped=true;render();say(d[1])};
+const yes=$("yes");if(yes)yes.onclick=()=>{known[d[0]]=true;save();next()};
+const no=$("no");if(no)no.onclick=()=>{known[d[0]]=false;save();next()};
+const chk=$("chk");if(chk){const go=()=>{
+const a=strip($("a").value),ok=mode==="erkl"?okErkl(a,d):a===strip(d[2]);
+$("m").className="msg "+(ok?"ok":"bad");
+$("m").innerHTML=ok?"Richtig!":"Fast. Richtig: <b>"+esc(mode==="erkl"?d[0]:d[2])+"</b>";
+$("m").innerHTML+=xtra(d)+"<div class='row'><button class='b' id='hx'>Erklärung anhören</button></div>";if($("hx"))$("hx").onclick=()=>say(EXTRA2[d[0]]||(EXTRA[d[0]]||[])[0]||d[1]);
+known[d[0]]=ok;save();
+$("chk").textContent="Weiter";$("chk").onclick=next;
+if(!ok)say(d[1]);};chk.onclick=go;$("a").onkeydown=e=>{if(e.key==="Enter")go()}}
+}
+const FEHLER=[
+["Ich habe ein neues Projekt angebaut.","Ich habe ein neues Projekt erstellt.","anbauen heißt zum Beispiel ein Haus erweitern. Für etwas Neues sagt man erstellen."],
+["Ich habe die Instruktion beigefügt.","Ich habe die Anweisung hinzugefügt.","Anweisung ist hier das übliche Wort. Hinzufügen passt besser als beifügen."],
+["related (Englisch)","Bezüglich der Prüfung habe ich eine Frage.","bezüglich + Genitiv. Auch möglich: in Bezug auf + Akkusativ."],
+["wegen meinen Wörtern","mit meinen Wörtern / für meine Wörter","wegen passt hier nicht. Es geht um das Mittel oder den Zweck."],
+["im Cloud","in der Cloud","die Cloud ist feminin. in + Dativ: in der Cloud."],
+["diese Wortschatz","dieser Wortschatz","der Wortschatz ist maskulin."],
+["in diesen Artefakt stellen","in dieses Artefakt einbauen","das Artefakt ist neutral. in + Akkusativ: in dieses Artefakt."],
+["Erklärung von diesen Wörtern","Erklärung dieser Wörter","Der Genitiv klingt formeller. Auch möglich: Erklärung zu diesen Wörtern."],
+["als festgestellt","gespeichert / angeheftet","feststellen bedeutet bemerken."],
+["keine Kredit oder keine Tokens","kein Guthaben und keine Nachrichten mehr","das Guthaben ist neutral: kein Guthaben. Kredit bedeutet Darlehen."],
+["in mein Handy","auf meinem Handy","Wo? Dann Dativ: auf meinem Handy."],
+["wenn die deutsche Kurs kommt","wenn der deutsche Kurs beginnt","der Kurs ist maskulin. Ein Kurs beginnt oder startet."],
+["Ich habe gleich meine B2-Prüfung.","Ich habe bald meine B2-Prüfung.","gleich bedeutet in wenigen Minuten. Für später sagt man bald."],
+["noch eine andere Menü","noch ein anderes Menü","das Menü ist neutral."],
+["ich habe eine Laptop gekauft und bestellt","Ich habe einen Laptop bestellt.","der Laptop ist maskulin: Akkusativ einen Laptop. Kaufen und bestellen nicht zusammen sagen."],
+["die Brand","die Marke","Brand ist Englisch. Auf Deutsch: Marke oder Hersteller."],
+["Und das ist nicht seriös.","Das ist inakzeptabel.","seriös bedeutet vertrauenswürdig. Für nicht in Ordnung sagt man inakzeptabel."],
+["ich habe ein paar Defekte gefunden","Leider habe ich festgestellt, dass die Lieferung falsch ist.","Defekt bedeutet kaputt. Hier wurde das falsche Produkt geliefert."],
+["ich habe gefunden, dass …","ich habe festgestellt, dass …","Ein Problem stellt man fest. Finden benutzt man für Dinge, die man sucht."],
+["zu missverstanden","zu verwechseln","missverstehen heißt falsch verstehen. Mit Produkten sagt man verwechseln. Nach zu steht der Infinitiv."],
+["Und genau, …","(weglassen)","Füllwörter wie und genau passen nicht in eine formelle E-Mail."],
+["ich habe meine neue Ware bekommen","Ich habe die bestellte Ware erhalten.","erhalten ist formeller als bekommen. Bestellte Ware ist genauer als neue Ware."],
+["Das ist vielleicht nicht vorgesehen, oder?","Das darf nicht passieren.","Eine Frage mit oder klingt informell. In Beschwerden: klar und höflich."],
+["Kann man Fehler machen mit anderen Sachen, aber …","Bei anderen Dingen kann man Fehler machen, aber …","Das ist ein Aussagesatz: Das Verb steht auf Position 2."],
+["ist nicht ein B2-Niveau","entspricht nicht dem B2-Niveau","entsprechen + Dativ."],
+["meine Mühe zu geben","mir Mühe zu geben","sich Mühe geben: mir (Dativ)."],
+["alle neue Wörter","alle neuen Wörter","Nach alle im Plural: Adjektiv mit -en."],
+["meine Wortschatz","meinen Wortschatz","der Wortschatz ist maskulin: Akkusativ meinen."],
+["im Kontext stellen","in den Kontext stellen / als Kontext hinzufügen","Wohin? Dann Akkusativ: in den Kontext."],
+["Stellst du für mich direkt …?","Kannst du bitte … direkt … hinzufügen?","Höfliche Bitte: Kannst du bitte …? Dazu passt das Verb hinzufügen."],
+["Was macht Artefakt hier?","Was macht das Artefakt hier?","Das Nomen braucht den Artikel."],
+["warum muss man … haben","warum braucht man …","Für den Bedarf passt brauchen besser als müssen."],
+["HTML-Schedule / in meinem Schedule","HTML-Datei / in meiner HTML-Datei","Schedule bedeutet Zeitplan. Eine Datei ist eine Datei."],
+["nur ich einen Delete oder Löschel mache","nur ich lösche etwas","Das Verb heißt löschen."],
+["ich mache einen Löschel oder sage ich Bescheid","ich lösche es oder sage dir Bescheid","oder steht auf Position 0: Subjekt vor Verb, also ich sage dir Bescheid."],
+["als Start","zu Beginn / am Anfang","Zeitlich sagt man zu Beginn oder am Anfang."],
+["Redewendungen","Redemittel / Ausdrücke","Redewendung bedeutet Idiom, zum Beispiel: Das ist nicht mein Bier."],
+["die falsche Redewendungen","die falschen Redemittel","Plural mit bestimmtem Artikel: Adjektiv auf -en."],
+["nicht direkt geschaut ist","nicht sofort sichtbar ist","sichtbar beschreibt, was man sehen kann."],
+["Das ist nicht richtig, denke ich","Ich finde, das ist nicht klar.","Für eine Meinung: Ich finde, dass … Das klingt natürlicher."],
+["alles, was du mir Korrektur gemacht hast","alle Korrekturen, die du gemacht hast","Korrekturen macht man nicht mir, man gibt sie mir. Auch möglich: alles, was du mir korrigiert hast."],
+["drin bitte in meinen Artefakt","bitte in mein Artefakt einbauen","das Artefakt ist neutral. Wohin? Akkusativ: in mein Artefakt."],
+["Wenn ich einen Klick mache","Wenn ich einmal klicke","Auf Deutsch benutzt man das Verb klicken oder tippen."],
+["alle, was du im Fest hast","alles, was in der Seite ist","Nach alles steht was."],
+["Verstehst du mich vielleicht?","Verstehst du, was ich meine?","So fragst du, ob die Idee klar ist."],
+["die Beispiele, die ich alle Möglichkeit habe zu hören","alle Beispiele, die ich hören kann","Kurz und klar mit dem Modalverb können."],
+["mehrere Mal","mehrmals / mehrere Male","mehrmals ist ein Adverb und häufig im Alltag."],
+["bei Default","standardmäßig / als Standard","bei passt hier nicht."],
+["eine Pause-Button","einen Pause-Button","der Button ist maskulin: Akkusativ einen."],
+["alles von Anfang an geht","alles beginnt wieder von vorn","von vorn = noch einmal von Anfang."],
+["alles, was ich hier spreche","alles, was ich hier sage","sprechen benutzt man für eine Sprache oder ein Gespräch. Hier passt sagen oder schreiben."],
+["wenn der Chat am Ende geht","wenn der Chat zu Ende ist","zu Ende sein = fertig sein."],
+["einen Satz, die sagt","einen Satz, der sagt","der Satz ist maskulin: Relativpronomen der."],
+["in solcher Art und Weise, die ich kopieren kann","so, dass ich sie mit einem Klick kopieren kann","so, dass … ist ein einfacher Nebensatz für die Art und Weise."],
+["Die hat auch diesen Link","Sie soll auch diesen Link enthalten","die Anweisung ist feminin: sie. Enthalten bedeutet: etwas ist drin."],
+["Die Instruktion ist nicht völlig","Die Anweisung ist nicht vollständig","vollständig = es fehlt nichts."],
+["der Link sehe ich nicht","den Link sehe ich nicht","der Link ist maskulin: Akkusativ den."],
+["Der Link ist nicht in Instruktion","Der Link ist nicht in der Anweisung","das Nomen braucht den Artikel: in der Anweisung (Dativ)."],
+["ich habe alles in meine Instruktion drin gestellt","ich habe alles in meine Anweisung eingefügt","einfügen passt zu Text. Drin stellen gibt es nicht."],
+["ich möchte es einfach implementieren","ich möchte, dass du es umsetzt","umsetzen ist das natürliche Wort im Beruf."],
+["Alles, was ich sage, wie in Instruktion ist, mache bitte.","Mach bitte alles, was in der Anweisung steht.","Nebensatz nach alles: was. Das Verb steht am Ende: was in der Anweisung steht."],
+["ich möchte weiter Entwicklungen machen","ich möchte mein Artefakt weiterentwickeln","weiterentwickeln ist ein Verb. Entwicklungen machen klingt unnatürlich."],
+["die Stimme einen Button hat","einen Button für die Stimme haben","Der Button ist für die Stimme. Im Hauptsatz: Ich möchte einen Button haben."],
+["wenn die Stimme wählt","wenn ich die Stimme auswählen kann","auswählen ist trennbar und passt zu Optionen."],
+["sehr, sehr naturale Stimme","eine sehr natürliche Stimme","Das Adjektiv heißt natürlich. Nach eine: natürliche Stimme."],
+["Ich möchte … die Wörter erklären sein","Neben jedem Satz sollen die wichtigsten Wörter erklärt werden.","Passiv: werden + Partizip II. erklärt werden, nicht erklären sein."],
+["ist alles, was als letztens gesagt wurde, drin","Ist alles drin, was ich zuletzt gesagt habe?","zuletzt = das letzte Mal. letztens ist eher locker."],
+["als weitestens","außerdem / darüber hinaus","So fügst du einen neuen Punkt hinzu."],
+["wenn die Texte gelesen ist","wenn der Text gelesen wurde","Passiv Vergangenheit: wurde gelesen. Singular: der Text."],
+["geht im Monitor weiter in den nächsten Text","auf dem Bildschirm geht es zum nächsten Text weiter","auf dem Bildschirm. Wohin? zum nächsten Text."],
+["jede Worte","jedes Wort / alle Wörter","jedes + Singular. alle + Plural."],
+["wenn die Worte gelesen wurde","wenn die Wörter gelesen wurden","Plural: wurden. Einzelne Wörter heißen Wörter."],
+["mit die Stimme","mit der Stimme","mit + Dativ: mit der Stimme."],
+["wegen diesen gefärbte Worte","wegen der farbigen Wörter","farbig ist das Adjektiv. wegen + Genitiv."],
+["eine sehr süße Farbe","eine sehr dezente Farbe","süß bedeutet Zucker. Für eine ruhige Farbe sagt man dezent oder sanft."],
+["eine Farbe, die Problem ist","eine Farbe, die kein Problem ist","Mit Problem steht kein: kein Problem."],
+["wie ein Blick","auf einen Blick","Feste Wendung: auf einen Blick."],
+["jede Play-Button, Spielbutton","neben jedem Play-Button","neben + Dativ. Der Button ist maskulin. Spielbutton gibt es nicht."],
+["die Main-Button oder die Haupt-Button","der Hauptbutton / die Hauptschaltfläche","Button ist maskulin. Main ist Englisch."],
+["geht nicht oder sieht man nicht mehr","ist nicht mehr sichtbar","sichtbar sagt klar, dass man es nicht mehr sehen kann."],
+["bleibt stehen oder fixiert","bleibt fest an derselben Stelle","fixiert ist ein Zustand: Der Button bleibt fixiert."],
+["Wie am besten machst du in diesem Bezug","Was ist deiner Meinung nach die beste Lösung?","Offene Frage nach der besten Lösung."],
+["hilft man nicht mit B2-Niveau","hilft mir nicht für das B2-Niveau","helfen + Dativ: mir. Für das Ziel: für das B2-Niveau."],
+["mit B1.2 oder mehr Niveau","auf B1.2-Niveau oder höher","auf einem Niveau. Mehr wird zu höher."],
+["mach eine Update","mach ein Update","das Update ist neutral."],
+["in diesem Bezug","in dieser Hinsicht","die Hinsicht ist feminin."],
+["das ist keine logisch","das ist nicht logisch","Adjektive verneint man mit nicht."],
+["für diesem Menü","für dieses Menü","für + Akkusativ: dieses Menü."],
+["weil das kommt zum Ende","weil es am Ende steht","Nebensatz: Das Verb steht am Ende des Satzes."],
+["es bleibt nur Anna zum Wählen","es steht nur Anna zur Auswahl","zur Auswahl stehen = verfügbar sein."],
+["die Buttonen","die Buttons","Plural von Button: die Buttons."],
+["nicht benützlich","nicht nützlich","Das Adjektiv heißt nützlich."],
+["bei jeder einige einzelne Redewendung","bei jedem einzelnen Redemittel","bei + Dativ: jedem einzelnen Redemittel (neutral)."],
+["die Wähle, wie viel ich hören möchte","die Auswahl, wie oft ich etwas hören möchte","Die Auswahl ist das Nomen. Bei Wiederholung fragt man wie oft."],
+["die andere Sachen","die anderen Sachen","Nach die im Plural: Adjektiv auf -en."],
+["Ich finde jetzt gut","Ich finde es jetzt gut.","finden braucht ein Objekt: es."],
+["weil wir haben schon","weil wir schon … haben","Nach weil steht das Verb am Ende."],
+["neben dem Stop-Button, nicht eine andere Reihe","in derselben Reihe wie der Stopp-Button, nicht in einer anderen Reihe","in + Dativ: in einer anderen Reihe. derselbe = identisch."],
+["wenn wir eine andere Reihe bekommen","wenn wir eine zweite Reihe haben","zweite Reihe passt besser als andere Reihe."],
+["im Monitor","auf dem Bildschirm","Auf dem Bildschirm sieht man etwas. Monitor ist das Gerät."],
+["wenn ich auf alle Hören drücke","wenn ich auf Alles abspielen tippe","auf dem Handy tippt man, am Computer klickt man."],
+["kommt nicht von Anfang an die Redewendungen","die Liste beginnt nicht von Anfang an","beginnen passt zu Liste. Das Subjekt ist die Liste."],
+["bleibt 2 oder 3 Reihen nicht unsichtbar","2 oder 3 Zeilen bleiben unsichtbar","nicht unsichtbar heißt sichtbar. Zeile = Reihe im Text."],
+["bleibt immer noch die Stimme nicht neu updated","die Stimme wird immer noch nicht aktualisiert","Passiv: wird aktualisiert. Update ist ein Nomen, updated gibt es nicht."],
+["Ich bekomme nicht die Stimme, die ich gewählt habe","Die Stimme, die ich gewählt habe, wird nicht angezeigt","Im Passiv steht die Stimme am Anfang: wird nicht angezeigt."],
+["bei Alles und Anwahl","bei Alles und Auswahl","Das Nomen heißt die Auswahl."],
+["bei Spielbutton automatisch kommt","beim Play-Button automatisch erscheint","beim = bei dem. erscheinen passt zu Anzeigen."],
+["bleibt Platz für die Reste von Buttonen","bleibt Platz für die restlichen Buttons","restlich ist das Adjektiv. Plural: die Buttons."],
+["ist sehr, sehr klein","er ist sehr klein","Jeder Satz braucht ein Subjekt: er (der Pause-Button)."],
+["2 Betonen","zwei Buttons","Das Wort ist Button, nicht Betonen."],
+["dieselbe Größe wie Wörter und Sätze","dieselbe Größe wie die Überschrift","Mit wie vergleicht man: wie die Überschrift."],
+["wenn ich Check mache","wenn ich ein Häkchen setze","Häkchen setzen = ankreuzen."],
+["kommen alle Redewendungen","werden alle Redemittel ausgewählt","Passiv: werden + Partizip II."],
+["in dieser Richtung","in dieser Hinsicht","Richtung ist ein Weg. Hinsicht ist ein Punkt."],
+["einen Button alles wählen","einen Button zum Auswählen aller Einträge","zum + Infinitiv als Nomen: zum Auswählen."],
+["unwählen","abwählen","Das Gegenteil von auswählen ist abwählen."],
+["alles noch einmal zurück nicht wählen","alles wieder abwählen / alle Auswahlen zurücksetzen","zurücksetzen bedeutet: wieder auf den Anfang stellen."],
+["die Play-Spiele-Button","den Play-Button","Spiele ist hier falsch. Wohin? Akkusativ: den Button."],
+["nebenan von erster Reihe","neben der ersten Zeile","neben + Dativ: neben der ersten Zeile."],
+["im gleichen Dimension","in derselben Größe","Dimension ist ein Fachwort. Für die Größe sagt man Größe."],
+["wenn wir keinen Platz mehr verschwunden","wenn wir keinen Platz mehr verlieren","Platz kann man verlieren oder verschwenden. Er verschwindet nicht."],
+["wenn wir noch eine Pause und andere Button geben","wenn wir noch einen Pause-Button und andere Buttons hinzufügen","hinzufügen passt zu Buttons. Plural: Buttons."],
+["wie findest du, wenn ich … Beherrsch-Button habe","was hältst du davon, wenn ich … einen Gelernt-Button habe","Was hältst du davon, wenn …? ist die natürliche Frage nach einer Meinung."],
+["Beherrsch-Button","Gelernt-Button","Das Verb beherrschen ist kein Teil eines Nomens. Gelernt passt besser."],
+["mache ich hier Klick","tippe ich hier","Auf dem Handy tippt man. Klick macht man nicht."],
+["geht direkt im Beherrschen-Bereich","geht es direkt in den Bereich Gelernt","Wohin? Akkusativ: in den Bereich. Es als Subjekt."],
+["wie bei der Ampel haben wir 3 Buttonen","wie bei einer Ampel haben wir drei Buttons","Plural: Buttons. Zahlen bis zwölf schreibt man oft aus."],
+["das heißt, man nicht gut kennen, dieses Wort","das heißt, man kennt dieses Wort nicht gut","Nach das heißt steht ein normaler Hauptsatz mit konjugiertem Verb."],
+["eine orange Button","einen orangen Button","der Button ist maskulin: einen orangen Button."],
+["Grüne Button","einen grünen Button","Akkusativ maskulin: einen grünen Button."],
+["die sehr schwere Wörter","die sehr schweren Wörter","Nach die im Plural: Adjektiv auf -en."],
+["Beherrscherzone","Beherrscht-Zone","Zusammensetzung mit dem Partizip: Beherrscht-Zone."],
+["bei Beherrsche-Button … kommt bist du sicher","beim Beherrscht-Button soll die Frage „Bist du sicher?“ erscheinen","beim = bei dem. Die Frage erscheint auf dem Bildschirm."],
+["ohne Absicht die Wörter löschen","ich habe aus Versehen Wörter gelöscht","Perfekt: habe + Partizip II. aus Versehen = ohne Absicht."],
+["das sieht so ähnlich wie ein Falsch","das sieht aus wie ein Fehlerzeichen","aussehen wie. Falsch ist ein Adjektiv, kein Nomen."],
+["eine Button, die spricht von selbst","einen Button, der selbsterklärend ist","Maskulin: einen Button, der. selbsterklärend = spricht für sich."],
+["wenn ich die nicht an ist","wenn sie aus ist","Die Ampel ist an oder aus. Das Subjekt ist sie."],
+["eine I-Information machen","ein Info-Symbol einbauen","das Symbol ist neutral. Einbauen passt zu Funktionen."],
+["wenn man diese I druckt","wenn man auf das i tippt","tippen auf + Akkusativ: auf das i."],
+["Bist hier!","Du bist hier!","Im Deutschen braucht der Satz ein Subjekt: Du bist hier."]
+];
+let hideF=true;
+function renderF(){
+const v=$("view");
+$("count").textContent=FEHLER.filter(f=>!hid("F:"+f[0])).length+" Korrekturen aus unseren Chats";
+v.innerHTML=`<div class="row" style="margin:0 0 6px"><button class="b p" id="tg">${hideF?"Lösungen immer zeigen":"Selbsttest: Lösungen verdecken"}</button><button class="i" data-i="mode">i</button></div>`+FEHLER.map((f,k)=>{if(hid("F:"+f[0]))return"";
+const body=`<div class="ok"><b>${esc(f[1])}</b></div><div class="tip">${esc(f[2])}</div><div class="row" style="margin-top:8px"><button class="b" data-s="${k}">Anhören</button><button class="b" data-d="${k}">Beherrscht</button></div>`;
+return `<div class="fx"><div class="bad"><s>${esc(f[0])}</s></div>${hideF?`<details><summary>Lösung zeigen</summary>${body}</details>`:body}</div>`}).join("");
+$("tg").onclick=()=>{hideF=!hideF;renderF()};
+v.querySelectorAll("[data-s]").forEach(b=>b.onclick=()=>say(FEHLER[b.dataset.s][1]));
+v.querySelectorAll("[data-d]").forEach(b=>b.onclick=()=>sure(b,()=>{setSt("F:"+FEHLER[b.dataset.d][0],'l');renderF()}));
+}
+function renderD0(){
+const v=$("view"),ks=Object.keys(done).filter(k=>done[k]);
+$("count").textContent=ks.length+" gelernt";
+v.innerHTML=ks.length?ks.map((k,n)=>`<div class="fx"><b>${esc(k.replace(/^F:/,""))}</b><div class="row" style="margin-top:6px"><button class="b" data-r="${n}">Zurückholen</button></div></div>`).join(""):`<p class="tip">Noch nichts hier. Wenn du ein Wort oder einen Fehler zu 100 % beherrschst, nimmst du ihn aus der Übung. Du kannst ihn hier jederzeit zurückholen.</p>`;
+v.querySelectorAll("[data-r]").forEach(b=>b.onclick=()=>{delete done[ks[b.dataset.r]];save();renderD()});
+}
+function next(){i=(i+1)%all().length;flipped=false;render()}
+$("tabs").onclick=e=>{const b=e.target.closest("button");if(!b)return;const was=mode===b.dataset.m;mode=was?'':b.dataset.m;flipped=false;zsrc='';
+document.querySelectorAll("#tabs button").forEach(x=>x.setAttribute("aria-pressed",!was&&x===b));render();if(!was)setTimeout(()=>{const nv=$('tabs');window.scrollTo({top:Math.max(0,nv.getBoundingClientRect().bottom+window.scrollY-64),behavior:'smooth'})},60)};
+$("addbtn").onclick=()=>{
+const w=$("nw").value.trim(),s=$("ns").value.trim();
+if(!w||!s){$("addmsg").className="msg bad";$("addmsg").textContent="Bitte Wort und Beispielsatz eingeben.";return}
+const key=w.replace(/^(der|die|das)\s+/i,"").split(" ")[0];
+custom.push([w,s,key]);save();$("nw").value="";$("ns").value="";
+$("addmsg").className="msg ok";$("addmsg").textContent="Gespeichert.";render()};
+function voiceList(){try{const a=speechSynthesis.getVoices();return $('va')&&$('va').checked?a:a.filter(v=>/^de/i.test(v.lang))}catch(e){return[]}}
+function fillVoices(){
+const s=$('vsel'),L=voiceList();
+s.innerHTML='<option value="">Standard-Stimme des Geräts</option>'+L.map(v=>`<option value="${esc(v.voiceURI||v.name)}"${(v.voiceURI||v.name)===vName?' selected':''}>${esc(v.name)} (${esc(v.lang)})${(m=>m?' · '+m[0]:'')(/premium|enhanced|compact|siri/i.exec((v.voiceURI||'')+' '+v.name))}</option>`).join('');
+$('vnote').textContent=L.length?L.length+' Stimmen gefunden. Tipp: Namen mit Premium, Enhanced, Neural oder Google klingen meist natürlicher. Ob eine Stimme männlich oder weiblich ist, hörst du beim Testen.':'Dein Gerät meldet keine deutsche Stimme. Installiere eine in den Spracheinstellungen deines Handys.';
+}
+function setRate(r){vRate=Math.max(.5,Math.min(1.5,Math.round(r*10)/10));$('vr').textContent=vRate.toFixed(1)+'x';try{localStorage.setItem('wb2r',vRate)}catch(e){}}
+$('vs').onclick=()=>setRate(vRate-.1);
+$('vf').onclick=()=>setRate(vRate+.1);
+$('vsel').onchange=e=>{vName=e.target.value;try{localStorage.setItem('wb2v',vName)}catch(err){}};
+$('vt').onclick=()=>say('Bezüglich Ihrer Bestellung möchte ich darauf hinweisen, dass die Lieferung unvollständig ist.');
+try{speechSynthesis.onvoiceschanged=fillVoices}catch(e){}
+setRate(vRate);fillVoices();
+$('vu').onclick=()=>{fillVoices();setTimeout(fillVoices,500);setTimeout(fillVoices,1500)};
+$('va').onchange=fillVoices;
+document.addEventListener('visibilitychange',()=>{if(!document.hidden)fillVoices()});
+document.querySelector('main').insertBefore($('vp'),$('tabs'));
+document.querySelector('details.add').addEventListener('toggle',e=>{if(e.target.open)setTimeout(()=>e.target.scrollIntoView({behavior:'smooth',block:'start'}),60)});
+const INFO2={
+m_karte:['Karten','Du siehst ein Wort. Tippe auf [[Beispielsatz zeigen]]. Dann siehst du den Satz, die Erklärung und eine Merkhilfe. Sprich den Satz laut nach und bewerte dich mit [[Gewusst]] oder [[Noch nicht]]. Unter der Karte nimmst du mit [[Beherrsche ich zu 100 %: entfernen]] ein Wort aus der Übung. Dafür tippst du zweimal.'],
+m_hoeren:['Hören','Tippe auf [[Ganzen Satz anhören]]. Unten steht derselbe Satz mit einer Lücke. Schreibe das Wort, das fehlt, und tippe auf [[Prüfen]]. Danach kannst du mit [[Erklärung anhören]] die Erklärung hören.'],
+m_luecke:['Lücke','Du siehst einen Satz mit einer Lücke. Schreibe das fehlende Wort in der richtigen Form und tippe auf [[Prüfen]]. Die Grundform steht darunter. Mit [[Anhören]] hörst du den Satz.'],
+m_erkl:['Erklärung','Du liest eine Erklärung und suchst das passende Wort. Der Anfangsbuchstabe hilft dir. Tippe dann auf [[Prüfen]].'],
+m_fehler:['Fehler','Hier stehen deine falschen Sätze. Tippe auf [[Lösung zeigen]], um die richtige Version zu sehen. Mit [[Anhören]] hörst du sie. Mit [[Beherrscht]] nimmst du den Eintrag aus der Liste. Dafür tippst du zweimal. Der Knopf oben, [[Lösungen immer zeigen]] oder [[Selbsttest: Lösungen verdecken]], schaltet die Lösungen an oder aus.'],
+m_fertig:['Zonen','Die Zonen zeigen, wie gut du Wörter und Korrekturen kennst. Tippe auf eine Karte, zum Beispiel [[Schwer]], [[Mittel]] oder [[Grün]], um nur diese Einträge zu sehen und zu hören. Mit [[‹ Zurück]] kommst du zur Übersicht zurück.'],
+m_hoerliste:['Hörliste','Du hörst Wörter, Sätze und Erklärungen nacheinander. Oben steht die feste Leiste mit den Knöpfen zum Abspielen. Darunter wählst du die Gruppe [[Wort&Satz]] oder [[Korrektur]]. Mit der Ampel in jeder Zeile stellst du ein, wie schwer ein Wort für dich ist.'],
+bar:['Die Leiste oben','[[▶ Alles]] liest die sichtbare Gruppe vor. Wenn du Einträge ankreuzt, steht dort [[▶ Auswahl]], und nur diese werden gelesen. [[II]] hält an und leuchtet dann blau. Tippe noch einmal darauf, dann geht es weiter. [[■]] beendet alles, danach beginnt die Liste wieder von vorn. [[↻ 1x]] ist die Anzahl der Wiederholungen: Jeder Eintrag wird so oft gelesen.'],
+chips:['Ampel und Filter','Die Filter zeigen nur Wörter mit einer bestimmten Ampel: [[Alle]] zeigt alles, [[Neu]] zeigt Wörter ohne Ampel. Der rote Punkt zeigt [[Schwer]], der orange Punkt [[Mittel]]. Der grüne Punkt bringt dich in die Zone [[Grün]]. Die Ampel selbst stellst du in jeder Zeile ein: Tippe auf die kleine Ampel und wähle [[Schwer]], [[Mittel]], [[Leicht]] oder [[Aus]].'],
+opts:['Erkl., Alle und Keine','[[Erkl.]] liest nach jedem Satz die Erklärung vor. [[✓ Alle]] wählt alle Einträge der sichtbaren Gruppe aus. [[✕ Keine]] nimmt alle Häkchen weg.'],
+voice:['Stimme','[[Langsamer]] und [[Schneller]] ändern das Tempo. In der Liste wählst du eine Stimme. Mit [[Stimme testen]] hörst du sie. Wenn deine Stimme fehlt, tippe auf [[Liste aktualisieren]].'],
+zonen:['Zonen','Die Zonen zeigen, wie schwer dir Wörter und Korrekturen fallen. Tippe auf eine Zone, um nur ihre Einträge zu sehen und zu hören. Kreuze Einträge an, dann kannst du sie zusammen verschieben. Zur Sicherheit tippst du dabei zweimal: Zuerst steht auf dem Knopf [[Sicher?]], dann bestätigst du.'],
+pick:['Die Ampel-Knöpfe','[[Schwer]], [[Mittel]] und [[Leicht]] sortieren das Wort in eine Zone. Du musst einmal bestätigen: Auf dem Knopf steht dann [[Sicher?]]. [[Aus]] schaltet die Ampel für dieses Wort wieder aus. Das Wort hat dann keine Zone mehr und ist wieder neu. [[Aus]] geht sofort. In einer Zone heißt dieser Knopf [[↩ Zurückholen]]. [[✓ Gelernt]] und [[★ Beherrscht]] gibt es nur in einer Zone.'],
+gw:['Wort&Satz','Hier stehen die Wörter mit Beispielsatz und Erklärung. Tippe auf [[Wort&Satz]], um diese Gruppe zu sehen. Die andere Gruppe wird dann ausgeblendet. Die Zahl zeigt, wie viele Einträge noch zu lesen sind.'],
+gf:['Korrektur','Hier stehen deine falschen Sätze mit der Lösung. Tippe auf [[Korrektur]], um diese Gruppe zu sehen. Die andere Gruppe wird dann ausgeblendet. Die Zahl zeigt, wie viele Einträge noch zu lesen sind.']
+};
+INFO2.pick=['Die Ampel-Knöpfe','[[Schwer]], [[Mittel]], [[Leicht]] und [[Aus]] brauchen eine Bestätigung: Auf dem Knopf steht dann [[Sicher?]]. Tippe noch einmal, um es auszuführen. [[Aus]] schaltet die Ampel für dieses Wort wieder aus, und das Wort ist dann wieder neu. Wenn du den Knopf deiner aktuellen Zone antippst, steht kurz [[Du bist hier!]] darauf. Grüne Wörter bleiben in der Liste und bekommen einen grünen Rahmen. In einer Zone heißt [[Aus]] jetzt [[↩ Zurückholen]]. [[✓ Gelernt]] und [[★ Beherrscht]] gibt es nur in einer Zone. In der Zone Beherrscht gibt es außerdem [[Entfernen]].'];
+INFO2.zonen=['Zonen','Die Zonen zeigen, wie schwer dir Wörter und Korrekturen fallen. Tippe auf eine Zone, um nur ihre Einträge zu sehen und zu hören. Kreuze Einträge an, dann kannst du sie zusammen verschieben. Zur Sicherheit tippst du dabei zweimal: Zuerst steht auf dem Knopf [[Sicher?]], dann bestätigst du. In der Zone [[Beherrscht]] kannst du einen Eintrag mit [[Entfernen]] ganz aus der Liste nehmen.'];
+INFO2.m_hoeren[1]+=' Mit [[Sprechen]] kannst du die Antwort sagen. Auf dem iPhone geht auch das Mikrofon der Tastatur, in Windows Win + H.';
+INFO2.m_luecke[1]+=' Mit [[Sprechen]] kannst du die Antwort sagen. Auf dem iPhone geht auch das Mikrofon der Tastatur, in Windows Win + H.';
+INFO2.m_erkl[1]+=' Mit [[Sprechen]] kannst du die Antwort sagen. Auf dem iPhone geht auch das Mikrofon der Tastatur, in Windows Win + H.';
+INFO2.m_red=['B2-Redewendungen','Hier sammelst du wichtige Redemittel nach Thema und Unterthema. Tippe auf ein Thema, um es zu öffnen. [[▶]] liest einen Ausdruck vor, [[▶ Unterthema]] liest alle Ausdrücke dieses Unterthemas, [[■ Stopp]] hält an. Unten kannst du mit [[Eigenes Redemittel hinzufügen]] eigene Ausdrücke speichern. Eigene Ausdrücke nimmst du mit [[Entfernen]] wieder heraus (zweimal tippen).'];
+INFO2.m_muend=['B2-Mündliche Themen','Hier stehen 8 Themen zum Vorbereiten auf die mündliche Prüfung, jeweils mit Fragen, die du beantworten können solltest, und nützlichen Redemitteln. [[▶]] liest einen Ausdruck vor. Schreibe eigene Stichpunkte in das Notizfeld und hake [[Vorbereitet]] ab, wenn du ein Thema sicher kannst. Die Liste ist ein Vorschlag und kein offizieller Prüfungskatalog.'];
+INFO2.m_=['Tabs','Tippe auf einen Tab, um ihn zu öffnen. Tippst du noch einmal auf denselben Tab, schließt er sich.'];
+const INFO={
+m_karte:['Karten','Du siehst ein Wort. Tippe auf „Beispielsatz zeigen“. Dann siehst du Satz, Erklärung und Merkhilfe. Sprich den Satz laut nach und bewerte dich. Unter der Karte kannst du ein Wort als gelernt entfernen. Dazu tippst du zweimal.'],
+m_hoeren:['Hören','Tippe auf „Ganzen Satz anhören“. Unten steht derselbe Satz mit einer Lücke. Schreibe das Wort, das in der Lücke fehlt, und tippe auf „Prüfen“.'],
+m_luecke:['Lücke','Du siehst einen Satz mit einer Lücke. Schreibe das fehlende Wort in der richtigen Form. Die Grundform steht darunter.'],
+m_erkl:['Erklärung','Du liest eine Erklärung und suchst das passende Wort. Der Anfangsbuchstabe hilft dir.'],
+m_fehler:['Fehler','Hier stehen deine falschen Sätze. Tippe auf „Lösung zeigen“, um die richtige Version zu sehen. „Beherrscht“ nimmt den Eintrag aus der Liste. Dazu tippst du zweimal.'],
+m_fertig:['Zonen','Hier liegen alle Wörter, die du mit der Ampel markiert hast: Schwer (rot), Mittel (orange), Grün (leicht), Gelernt und Beherrscht. Tippe oben auf eine Zone. Du siehst dann nur die Einträge dieser Zone, genau wie in der Hörliste, und kannst sie anhören. Tippe bei einem Eintrag auf die Ampel, um ihn zu verschieben. „Zurückholen“ bringt ihn zurück in die Übung.'],
+m_hoerliste:['Hörliste','Du hörst Wörter, Sätze und Erklärungen nacheinander. Oben stehen die Knöpfe zum Abspielen. Darunter ist die Liste. Mit der Ampel in jeder Zeile stellst du ein, wie schwer ein Wort für dich ist.'],
+bar:['Die Leiste oben','▶ Alles liest die sichtbare Gruppe vor. Wenn du Einträge ankreuzt, steht dort ▶ Auswahl, und nur diese werden gelesen. II hält an und leuchtet dann blau. Tippe noch einmal darauf, dann geht es weiter. ■ beendet alles, danach beginnt die Liste wieder von vorn. ↻ 1x ist die Anzahl der Wiederholungen: Jeder Eintrag wird so oft gelesen.'],
+chips:['Ampel und Filter','Die Ampel stellst du in jeder Zeile ein: rot = Schwer, orange = Mittel, grün = Leicht. „Aus“ schaltet die Ampel wieder aus. Grüne Wörter gehen in die Zone Grün. Du findest sie im Tab Zonen oder mit dem Knopf Grün ›. Dazu tippst du zweimal. Die Filter zeigen nur Wörter mit einer bestimmten Ampel. „Neu“ zeigt Wörter ohne Ampel.'],
+pick:['Die Ampel-Knöpfe','Schwer, Mittel und Leicht sortieren das Wort in eine Zone. Dein Tipp muss einmal bestätigt werden („Sicher?“). Aus schaltet die Ampel für dieses Wort wieder aus: Das Wort hat dann keine Zone mehr und ist wieder Neu. Aus geht sofort. In einer Zone heißt der Knopf Zurückholen. Gelernt und Beherrscht gibt es nur in einer Zone.'],
+opts:['Erkl., Alle und Keine','Erkl. liest nach jedem Satz die Erklärung vor. ✓ Alle wählt alle Einträge der sichtbaren Gruppe aus. ✕ Keine nimmt alle Häkchen weg.'],
+zonen:['Zonen','Die Zonen zeigen, wie schwer dir Wörter und Korrekturen fallen. Tippe auf eine Zone, um nur ihre Einträge zu sehen und zu hören. Kreuze Einträge an, dann kannst du sie zusammen verschieben. Zur Sicherheit tippst du dabei zweimal.'],
+gw:['Wörter&Sätze','Hier stehen die Wörter mit Beispielsatz und Erklärung. Tippe auf den Schalter, um diese Gruppe zu sehen. Die andere Gruppe wird dann ausgeblendet.'],
+gf:['Korrekturen','Hier stehen die richtigen Sätze aus deinen Korrekturen. Tippe auf den Schalter, um diese Gruppe zu sehen. Die andere Gruppe wird dann ausgeblendet.'],
+sh:['Gruppen','Alle wählt alle Einträge der sichtbaren Gruppe aus. Keine nimmt alle Häkchen weg.'],
+voice:['Stimme','Langsamer und Schneller ändern das Tempo. In der Liste wählst du eine Stimme. Mit „Stimme testen“ hörst du sie. Wenn deine Stimme fehlt, tippe auf „Liste aktualisieren“.']
+};
+document.addEventListener('click',e=>{const sh0=$('sheet');const b=e.target.closest('[data-i]');if(!b){if(sh0.classList.contains('on')&&!e.target.closest('#sheet'))sh0.classList.remove('on');return}if(sh0.classList.contains('on')&&window._sb===b){sh0.classList.remove('on');return}window._sb=b;const k=b.dataset.i==='mode'?'m_'+mode:b.dataset.i;const t=INFO2[k]||INFO[k];if(!t)return;$('sbody').innerHTML='<div class=ih>ⓘ Information</div><b>'+esc(t[0])+'</b>'+esc(t[1]).replace(/\[\[(.+?)\]\]/g,(m,n)=>'<span class="bn '+(({Schwer:'bn-r',Mittel:'bn-o',Leicht:'bn-g','Grün':'bn-g'})[n]||'')+'">'+n+'</span>');const sh=$('sheet');sh.classList.add('on');const r=b.getBoundingClientRect();sh.style.bottom='auto';sh.style.top=Math.max(8,Math.min(r.bottom+8,innerHeight-sh.offsetHeight-12))+'px';if(innerWidth>=700)sh.style.left=Math.max(12,Math.min(r.left,innerWidth-sh.offsetWidth-12))+'px'});
+$('sclose').onclick=()=>$('sheet').classList.remove('on');
+window.addEventListener('scroll',()=>$('sheet').classList.remove('on'),{passive:true});
+function openSheet(title,text,b){$('sbody').innerHTML='<div class=ih>ⓘ Information</div><b>'+esc(title)+'</b>'+esc(text);const sh=$('sheet');sh.classList.add('on');const r=b.getBoundingClientRect();sh.style.bottom='auto';sh.style.top=Math.max(8,Math.min(r.bottom+8,innerHeight-sh.offsetHeight-12))+'px';if(innerWidth>=700)sh.style.left=Math.max(12,Math.min(r.left,innerWidth-sh.offsetWidth-12))+'px'}
+document.addEventListener('click',e=>{const b=e.target.closest('[data-mic]');if(!b)return;const inp=document.getElementById(b.dataset.mic);if(!inp)return;const SR=window.SpeechRecognition||window.webkitSpeechRecognition;const fail=m=>{b.classList.remove('p');openSheet('Spracheingabe',(m||'Die Spracheingabe funktioniert hier nicht.')+' Alternative: Auf dem iPhone benutzt du das Mikrofon der Tastatur, in Windows drückst du Win + H.',b)};if(!SR){fail();return}try{const r=new SR();r.lang='de-DE';r.interimResults=false;r.onresult=ev=>{inp.value=(inp.value+' '+ev.results[0][0].transcript).trim()};r.onend=()=>b.classList.remove('p');r.onerror=ev=>fail(ev.error==='not-allowed'?'Das Mikrofon ist blockiert. Erlaube es in den Einstellungen der Seite (Schloss-Symbol in der Adressleiste).':ev.error==='no-speech'?'Ich habe nichts gehört. Versuche es noch einmal.':ev.error==='network'?'Die Spracherkennung braucht eine Internetverbindung.':'');b.classList.add('p');r.start()}catch(err){fail()}});
+function goZone(z){mode='fertig';zt=z;zsrc=z;document.querySelectorAll('#tabs button').forEach(x=>x.setAttribute('aria-pressed',x.dataset.m==='fertig'));render();window.scrollTo({top:0,behavior:'smooth'})}
+render();
+</script>
+</body>
+</html>
