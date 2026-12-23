@@ -69,7 +69,7 @@ Beim Vorlesen wird **jedes Wort einzeln farbig markiert**, und die Liste scrollt
 
 ### Private Seite: B2-Redemittel
 
-Die Datei `privat/b2-beruf-privat.html` enthält alles aus der öffentlichen Seite und zusätzlich 671 Redemittel mit albanischer Übersetzung, geordnet nach Prüfungsteilen.
+Die Datei `privat/b2-beruf-privat.html` enthält alles aus der öffentlichen Seite und zusätzlich 723 Redemittel mit albanischer Übersetzung, geordnet nach Prüfungsteilen.
 
 **Heute: 10**
 
@@ -84,7 +84,11 @@ Die Datei `privat/b2-beruf-privat.html` enthält alles aus der öffentlichen Sei
 - Suchfeld (Deutsch und Albanisch) und Filter nach Ampel.
 - Die Ampel funktioniert wie bei den Wörtern. Im Tab **Zonen** gibt es eine eigene Gruppe **Redemittel**.
 
-**B2-Mündliche Themen** zeigt hier die acht Themen aus dem telc-Übungstest „Deutsch-Test für den Beruf B2“. Die früheren Themen mit Notizen stehen ganz unten.
+**Mündliche Themen:** die acht Themen aus dem telc-Übungstest „Deutsch-Test für den Beruf B2“, jeweils mit Plan, Redemitteln, Beispieltext zum Mitlesen, Nachfragen, eigenem Text und Zwei-Minuten-Uhr. Die früheren Themen mit Notizen stehen ganz unten.
+
+**Schreiben:** Antwort auf eine Beschwerde und Forumsbeitrag. Aufgabe wählen, Bauplan öffnen, 20 Minuten schreiben, mit **Für Claude kopieren** korrigieren lassen.
+
+**Grammatik:** 16 B2-Themen mit Erklärung auf Albanisch und Deutsch, Beispielen, Übungen und passenden Videos. Unter **Alle Videos** stehen 126 Lektionen von A1 bis B1.
 
 ### Ampel und Zonen
 
@@ -139,6 +143,8 @@ Die Seite speichert im Browser (`localStorage`):
 | `wb2red` | eigene Redemittel |
 | `wb2mt` | Notizen und Häkchen der früheren mündlichen Themen |
 | `wb2mt2` | Notizen und Häkchen der acht telc-Themen (private Seite) |
+| `wb2wr` | Texte aus dem Tab Schreiben (private Seite) |
+| `wb2gr` | gelöste Übungen und gesehene Videos (private Seite) |
 | `wb2heute` | Tagesübung, Tests und eigene Sätze (private Seite) |
 
 Der Fortschritt ist **pro Gerät, pro Browser und pro Seitenadresse** getrennt. Artefakt, HTML-Datei und GitHub-Seite teilen ihn nicht.
