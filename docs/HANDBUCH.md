@@ -67,28 +67,25 @@ Feste Leiste oben (bleibt beim Scrollen sichtbar):
 Darunter: **Erkl.** (Erklärung mitlesen), **✓ Alle** und **✕ Keine**, der Bereich **Wort&Satz&Korrektur-Zonen**, Filter (Alle, Neu, rot, orange, grün) und die Liste.
 Beim Vorlesen wird **jedes Wort einzeln farbig markiert**, und die Liste scrollt zum nächsten Eintrag.
 
-### Private Seite: B2-Redemittel
+### Private Seite
 
-Die Datei `privat/b2-beruf-privat.html` enthält alles aus der öffentlichen Seite und zusätzlich 723 Redemittel mit albanischer Übersetzung, geordnet nach Prüfungsteilen.
+Die Datei `privat/b2-beruf-privat.html` ist neu aufgebaut. Statt vieler Tabs gibt es fünf Bereiche (auf dem Handy unten, am Computer links):
 
-**Heute: 10**
+| Bereich | Inhalt |
+|---|---|
+| **Heute** | Tagesplan mit Test, 10 Redemitteln, Wörtern, Sprechen oder Schreiben und Grammatik. Dazu dein Fortschritt. |
+| **Wörter** | **Üben** (Karte, Lücke, Hören, Raten), **Liste** und **Meine Fehler**. Gewusste Wörter kommen nach 1, 3, 7, 14 und 30 Tagen wieder. |
+| **Redemittel** | 723 Redemittel nach Prüfungsteilen, mit Übersetzung, Suche und Ampel. |
+| **Prüfung** | **Sprechen** (acht Themen mit Uhr) und **Schreiben** (E-Mail und Forumsbeitrag). |
+| **Grammatik** | 16 Themen auf Albanisch und Deutsch, Übungen und 126 Videos. |
 
-1. Prüfungsteil wählen oder **Automatisch** lassen (jeden Tag ein anderer Teil).
-2. Jedes Redemittel in drei Schritten üben: **Sprechen** (Albanisch lesen, Deutsch sagen), **Lücke** (fehlendes Wort schreiben), **Eigener Satz**.
-3. Am Ende **Sätze für Claude kopieren** und im Chat korrigieren lassen.
-4. Am nächsten Übungstag kommt zuerst der **Test**. Falsche Redemittel gehen automatisch in die Zone **Schwer**. Ein Fehler in der Lücke setzt die Ampel auf **Mittel**.
+- **Ganzes Thema:** ▶ neben einem Thema liest alles darin vor. Die Ampel daneben stellt das ganze Thema ein (zweimal tippen, mit Rückgängig).
+- **Vorlesen:** Unten erscheint eine Leiste mit Pause, Stopp, Wiederholungen und Erklärung.
+- **Sprechuhr:** Sie läuft beim freien Sprechen, beim Vorlesen und beim Diktieren mit. Ziel: zwei Minuten.
+- **Mit Technik:** zeigt auch Wörter und Korrekturen über Buttons und Webseiten.
+- **Menü oben rechts:** Stimme, Hell/Dunkel, **Fortschritt sichern und laden**. So bringst du deinen Stand auch auf ein anderes Gerät.
 
-**Alle Redemittel**
-
-- Teil öffnen, dann Unterthema. **▶** liest den Beispielsatz, **Shqip zeigen** zeigt die Übersetzung.
-- Suchfeld (Deutsch und Albanisch) und Filter nach Ampel.
-- Die Ampel funktioniert wie bei den Wörtern. Im Tab **Zonen** gibt es eine eigene Gruppe **Redemittel**.
-
-**Mündliche Themen:** die acht Themen aus dem telc-Übungstest „Deutsch-Test für den Beruf B2“, jeweils mit Plan, Redemitteln, Beispieltext zum Mitlesen, Nachfragen, eigenem Text und Zwei-Minuten-Uhr. Die früheren Themen mit Notizen stehen ganz unten.
-
-**Schreiben:** Antwort auf eine Beschwerde und Forumsbeitrag. Aufgabe wählen, Bauplan öffnen, 20 Minuten schreiben, mit **Für Claude kopieren** korrigieren lassen.
-
-**Grammatik:** 16 B2-Themen mit Erklärung auf Albanisch und Deutsch, Beispielen, Übungen und passenden Videos. Unter **Alle Videos** stehen 126 Lektionen von A1 bis B1.
+Die Version vor dem Umbau liegt in `privat/sicherung/`. Die folgenden Abschnitte beschreiben die öffentliche Seite.
 
 ### Ampel und Zonen
 
@@ -146,6 +143,8 @@ Die Seite speichert im Browser (`localStorage`):
 | `wb2wr` | Texte aus dem Tab Schreiben (private Seite) |
 | `wb2gr` | gelöste Übungen und gesehene Videos (private Seite) |
 | `wb2heute` | Tagesübung, Tests und eigene Sätze (private Seite) |
+| `wb2l` | Wiederholungsplan der Wörter (private Seite) |
+| `wb2log`, `wb2cfg`, `wb2tm` | Übungstage, Einstellungen, Schreibuhr (private Seite) |
 
 Der Fortschritt ist **pro Gerät, pro Browser und pro Seitenadresse** getrennt. Artefakt, HTML-Datei und GitHub-Seite teilen ihn nicht.
 
