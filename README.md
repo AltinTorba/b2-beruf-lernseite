@@ -1,60 +1,82 @@
-# B2 Beruf – Lernseite für telc Deutsch B2·Beruf
+# Wortschatz B2 Beruf
 
-Eine kleine Lernseite (eine einzige HTML-Datei) zur Vorbereitung auf **telc Deutsch B2·Beruf**.
-Sie ist im Gespräch mit Claude entstanden und wächst bei jeder Übung weiter.
+Eine kostenlose Lernseite für Deutsch im Beruf, auf den Niveaus **B1 und B2**, mit Übersetzungen auf **Albanisch**.
 
-**Live-Seite (GitHub Pages):** `https://<DEIN-NAME>.github.io/<REPO-NAME>/`
+**Zur Seite:** https://altintorba.github.io/b2-beruf-lernseite/
 
-## Was die Seite kann
+*Shqip: Faqe falas për të mësuar gjermanishten e punës, në nivelet B1 dhe B2, me përkthime në shqip.*
 
-- **Karten, Hören, Lücke, Erklärung:** vier Übungsarten für Wörter und Redemittel.
-- **Fehler:** deine eigenen Fehler mit Lösung (zuerst verdeckt) und Grund.
-- **Hörliste:** alles vorlesen lassen, mit Pause, Stopp, Wiederholungen, farbigem Mitlesen und Erklärung.
-- **Ampel und Zonen:** Schwer (rot), Mittel (orange), Leicht (grün), Gelernt, Beherrscht, mit Rahmen in der Zonenfarbe.
-- **Stimme:** Tempo und Stimme wählbar (die Stimmen kommen vom Handy).
-- **i-Hinweise** zu jedem Bereich und **Spracheingabe** (🎤) bei den Eingabefeldern.
-- **B2-Redemittel:** 37 Ausdrücke nach Thema und Unterthema, dazu eigene (der Tab heißt auf dieser Seite noch „B2-Redewendungen“).
-- **B2-Mündliche Themen:** acht Themen mit Fragen, Redemitteln und Notizfeld.
-- Läuft **offline** und speichert den Fortschritt im Browser (`localStorage`).
+## Für wen ist die Seite?
 
-## Dateien
+Für alle, die sich auf einen Kurs oder eine Prüfung „Deutsch für den Beruf B2“ vorbereiten, besonders für Menschen, die Albanisch sprechen.
 
-| Datei / Ordner | Inhalt |
+## Die sechs Bereiche
+
+| Bereich | Was du dort machst |
 |---|---|
-| `index.html` | die Lernseite (wird von GitHub Pages angezeigt) |
-| `docs/HANDBUCH.md` | Bedienungsanleitung und Funktionsweise |
-| `docs/INSTRUKTION.md` | die Projekt-Anweisung für Claude zum Kopieren |
-| `docs/PROMPTS.md` | alle wichtigen Prompts (**nur lokal**, nicht auf GitHub) |
-| `docs/CHAT-VERLAUF.md` | Zusammenfassung des ganzen Chats (**nur lokal**) |
-| `docs/GITHUB-PROMPT.md` | Prompt und Befehle, um das Projekt auf GitHub zu bringen |
-| `memory/GEDAECHTNIS.md` | Export des Projektgedächtnisses von Claude (**nur lokal**) |
-| `privat/b2-beruf-privat.html` | private Lernseite mit der ganzen Redemittel-Liste (**nur lokal**) |
-| `.gitignore` | legt fest, was nicht auf GitHub kommt |
-| `daten/WORTSCHATZ.md` | alle Wörter mit Erklärungen (automatisch erzeugt) |
-| `daten/FEHLER.md` | alle Fehler und Korrekturen (automatisch erzeugt) |
-| `scripts/generate-md.mjs` | erzeugt die beiden Dateien in `daten/` aus `index.html` |
+| **Heute** | Ein Plan für jeden Tag. Jede Aufgabe hat eine eigene Seite, am Ende geht es zur nächsten. |
+| **Wörter** | 34 wichtige Wörter mit Karten, Lücken, Hören und Raten. Dazu 30 typische Fehler und eigene Wörter. |
+| **Birkenbihl** | 7 Geschichten, Wort für Wort auf Albanisch dekodiert, in vier Schritten. Eigene Texte sind möglich. |
+| **Redemittel** | 236 Sätze für Situationen im Beruf, zum Beispiel Telefon, Bewerbung und Reklamation. |
+| **Prüfung** | 8 Sprechthemen mit Uhr, 4 E-Mails und 6 Forumsbeiträge mit Bauplan. |
+| **Grammatik** | 16 Themen mit Erklärung, Übungen und 126 Videos auf Albanisch. |
+
+## Das kann die Seite
+
+- **Zwei Niveaus:** Oben wechselst du zwischen B1 und B2. Der Knopf „So klingt es auf B2“ zeigt zu jedem eingebauten B1-Satz eine Version auf höherem Niveau.
+- **Vorlesen:** Tempo, Wiederholungen, Pause zum Nachsprechen und Schleife sind einstellbar.
+- **Ampel:** Du ordnest alles in Schwer, Mittel, Leicht, Gelernt und Beherrscht und übst nur die Zone, die du brauchst.
+- **Hilfe:** Hinter dem i stehen Erklärungen, in den meisten Bereichen gibt es einen Tipp zum Üben.
+- **Hell und Dunkel**, für Handy und Computer.
 
 ## Schnellstart
 
-1. Seite öffnen (Link oben) oder `index.html` lokal im Browser öffnen.
-2. Auf dem iPhone in **Safari** öffnen und optional zum Home-Bildschirm hinzufügen.
-3. Stimme einstellen: **Stimme: Tempo und Sprecher**.
+1. Öffne die [Seite](https://altintorba.github.io/b2-beruf-lernseite/). Auf dem iPhone am besten in Safari.
+2. Wähle oben **B1** oder **B2**.
+3. Tippe bei **Heute** auf **Start**.
 
-## Aktualisieren, wenn neue Wörter dazukommen
+Klingt die Stimme nicht gut? Oben rechts in den Einstellungen kannst du eine andere wählen. Die Stimmen kommen von deinem Gerät.
 
-1. In Claude üben. Claude trägt neue Wörter und Fehler in das Artefakt ein und stellt `wortschatz-b2-beruf.html` bereit.
-2. Die Datei herunterladen und als `index.html` in diesen Ordner kopieren (alte Datei ersetzen).
-3. `node scripts/generate-md.mjs` ausführen (aktualisiert `daten/`).
-4. `git add -A && git commit -m "Update: neue Wörter" && git push`
-5. GitHub Pages zeigt die neue Version nach ein bis zwei Minuten.
+## Dein Fortschritt
 
-Mehr dazu in [docs/HANDBUCH.md](docs/HANDBUCH.md).
+Der Fortschritt liegt nur in deinem Browser, es gibt kein Konto. In den Einstellungen kannst du ihn als Datei speichern und auf einem anderen Gerät laden. Löschst du die Browserdaten, ist auch der Fortschritt weg. Sichere ihn deshalb ab und zu.
 
-## Was nicht auf GitHub kommt
+## Technik
 
-Die Datei `.gitignore` schließt private Dateien aus: `privat/`, `memory/`, `rezerv/`, `docs/CHAT-VERLAUF.md` und `docs/PROMPTS.md`. Sie bleiben auf dem Computer.
-Wichtig: Die private Seite nicht als `index.html` kopieren, sonst wird die Redemittel-Liste veröffentlicht.
+- Eine einzige Datei: `index.html` mit HTML, CSS und JavaScript
+- Kein Framework, keine Installation, kein eigener Server
+- Vorlesen und Diktieren über die Funktionen des Browsers
+- Nur die verlinkten Videos und manche Browserfunktionen, zum Beispiel das Diktieren, brauchen Internet.
 
-## Hinweis
+Zum Ausprobieren auf dem Computer reicht ein Doppelklick auf `index.html`.
 
-Der Lernfortschritt (Ampel, Zonen, eigene Wörter) liegt im Browser des jeweiligen Geräts und der jeweiligen Version der Seite. Er wird nicht zwischen Artefakt, Datei und GitHub-Seite synchronisiert.
+## Dateien
+
+| Datei | Inhalt |
+|---|---|
+| `index.html` | die Lernseite |
+| `docs/` | Handbuch und Anleitungen aus der ersten Version, teilweise veraltet |
+| `daten/WORTSCHATZ.md` | Wortliste aus der ersten Version |
+| `scripts/generate-md.mjs` | altes Hilfsskript, passt nicht mehr zur neuen Seite |
+
+## Commit-Nachrichten
+
+Jede größere Änderung wird so beschrieben:
+
+```text
+Kurzer Titel
+
+NEU       Was ist dazugekommen?
+BEHOBEN   Welcher Fehler ist weg?
+GELERNT   Was hilft auch in anderen Projekten?
+```
+
+## Fehler gefunden?
+
+Schreib bitte ein [Issue](https://github.com/AltinTorba/b2-beruf-lernseite/issues). Besonders hilfreich sind Hinweise zu den albanischen Übersetzungen, denn sie sind noch nicht vollständig geprüft.
+
+## Hinweise
+
+- Die Seite und viele Texte sind mit Hilfe von KI (Claude) entstanden.
+- Das ist ein privates Lernprojekt und kein offizielles Angebot eines Prüfungsanbieters.
+- Impressum und Datenschutz stehen unten auf der [Seite](https://altintorba.github.io/b2-beruf-lernseite/).
