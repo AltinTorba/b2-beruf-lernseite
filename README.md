@@ -56,9 +56,7 @@ Zum Ausprobieren auf dem Computer reicht ein Doppelklick auf `index.html`.
 | Datei | Inhalt |
 |---|---|
 | `index.html` | die Lernseite |
-| `docs/` | Handbuch und Anleitungen aus der ersten Version, teilweise veraltet |
-| `daten/WORTSCHATZ.md` | Wortliste aus der ersten Version |
-| `scripts/generate-md.mjs` | altes Hilfsskript, passt nicht mehr zur neuen Seite |
+| [`docs/HANDBUCH.md`](docs/HANDBUCH.md) | Handbuch: alle Bereiche Schritt für Schritt, Probleme und Lösungen, Hinweise für Entwickler |
 
 ## Commit-Nachrichten
 

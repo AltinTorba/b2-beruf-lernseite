@@ -1,177 +1,250 @@
-# Handbuch: B2 Beruf – Lernseite
+# Handbuch: Wortschatz B2 Beruf
 
-## 1. Überblick
+Dieses Handbuch erklärt die Lernseite Schritt für Schritt. Namen von Knöpfen sind **fett** geschrieben.
 
-Das Projekt besteht aus fünf Teilen, die zusammenarbeiten:
+**Zur Seite:** https://altintorba.github.io/b2-beruf-lernseite/
 
-1. **Claude-Projekt „B2 für Beruf“** mit der **Anweisung** (siehe `INSTRUKTION.md`).
-2. **Artefakt „Wortschatz B2 Beruf“** in Claude. Das ist die Lernseite, die Claude bei jeder Übung aktualisiert.
-3. **HTML-Datei** `wortschatz-b2-beruf.html`. Das ist dieselbe Seite als Datei für dein Handy, auch ohne Internet.
-4. **Projektgedächtnis** (`memory/GEDAECHTNIS.md`). Claude merkt sich dort dauerhafte Dinge: Ziel, Sprache, Wörter, Fehlerthemen.
-5. **GitHub-Repository und GitHub Pages.** Die Seite ist zusätzlich öffentlich als Webseite erreichbar und hat einen Verlauf.
+## Inhalt
 
-## 2. Einrichtung in Claude
+1. [Erste Schritte](#1-erste-schritte)
+2. [Die sechs Bereiche](#2-die-sechs-bereiche)
+3. [Vorlesen](#3-vorlesen)
+4. [Ampel und Zonen](#4-ampel-und-zonen)
+5. [Fehlerliste](#5-fehlerliste)
+6. [Fortschritt sichern](#6-fortschritt-sichern)
+7. [Probleme und Lösungen](#7-probleme-und-lösungen)
+8. [Für Entwickler](#8-für-entwickler)
 
-1. Neues Projekt anlegen, zum Beispiel „B2 für Beruf“.
-2. Die Anweisung aus `docs/INSTRUKTION.md` in die Projekt-Anweisung einfügen. Link zum Artefakt anpassen.
-3. Das Artefakt einmal erstellen lassen (Claude baut es beim ersten Wunsch nach einer Lernseite).
-4. Optional die HTML-Datei als Projektdatei hinzufügen. Dann sieht Claude sie in jedem Chat im Projekt.
-5. In einem neuen Chat im Projekt sagt Claude dir die Routine und beginnt mit der ersten Übung.
+## 1. Erste Schritte
 
-## 3. Tägliche Routine (30 bis 45 Minuten)
+1. Öffne die Seite. Du brauchst kein Konto und keine Installation.
+2. Wähle oben dein Niveau: **B1** oder **B2**.
+3. Tippe bei **Heute** auf **Start**.
 
-1. **Schreiben:** formelle E-Mail oder Beschwerde. Claude korrigiert, erklärt kurz und gibt einen besseren Satz.
-2. **Sprechen:** Rollenspiel (Telefonat, Meeting, Präsentation).
-3. **Wortschatz:** 10 neue Redemittel pro Tag. Am nächsten Tag macht Claude einen Test.
-4. **Grammatik:** Konnektoren, Passiv, Konjunktiv II, Nominalisierung, Relativsätze.
-5. **Einmal pro Woche:** Prüfungssimulation unter Zeitdruck.
+### B1 oder B2?
 
-Nach jeder Übung trägt Claude **neue Wörter, Redemittel und deine Fehler mit Korrektur** in das Artefakt ein und stellt die HTML-Datei bereit.
+- **B1** hat einfachere Sätze, Texte, Aufgaben und Regeln.
+- **B2** hat Sätze und Aufgaben wie in der Prüfung.
+- Auf B1 zeigt der Knopf **So klingt es auf B2** den Satz auf höherem Niveau. Bei Sprechen, Schreiben und Grammatik führt ein Knopf zum selben Thema auf B2.
+- Jedes Niveau hat einen eigenen Fortschritt. Nur die Wörter, die Fehler und deine eigenen Einträge sind auf beiden Niveaus gleich.
 
-## 4. Wie neue Wörter in die Seite kommen
+### Oben auf der Seite
 
-1. Du übst im Chat und schreibst auf Deutsch (oder diktierst).
-2. Claude korrigiert deine Sätze und nennt neue Wörter.
-3. Claude ändert das Artefakt mit kleinen Änderungen (nicht neu bauen).
-4. Claude stellt die aktualisierte Datei `wortschatz-b2-beruf.html` bereit.
-5. Du ersetzt die alte Datei auf dem Handy. Im Artefakt lädst du die Seite neu.
-6. Optional: Du kopierst die Datei als `index.html` ins GitHub-Repository und pushst (siehe Abschnitt 8).
-
-Claude kann nicht von selbst handeln, wenn ein Chat endet. Darum geschieht das Eintragen **nach jeder Übung**.
-
-## 5. Die Lernseite
-
-### Tabs
-
-| Tab | Was du dort machst |
+| Was | Wofür |
 |---|---|
-| **Karten** | Wort ansehen, Beispielsatz zeigen, Satz nachsprechen, dich bewerten (Gewusst / Noch nicht). Dazu Erklärung „Im Satz (B2)“, einfache Erklärung (B1), B2-Hinweis und Merkhilfe. |
-| **Hören** | Satz anhören, das fehlende Wort schreiben, prüfen, Erklärung anhören. |
-| **Lücke** | Lückensatz ausfüllen, in der richtigen Form. |
-| **Erklärung** | Erklärung lesen und das Wort finden. Der Anfangsbuchstabe hilft. |
-| **Fehler** | Deine falschen Sätze. Die Lösung ist zuerst verdeckt (Lösung zeigen). |
-| **Zonen** | Übersicht der fünf Zonen mit Statistik (Wörter und Korrekturen). Tippe auf eine Zone, um nur ihre Einträge zu sehen und zu hören. |
-| **Hörliste** | Alles vorlesen lassen. Die wichtigste Ansicht. |
-| **B2-Redemittel** | Ausdrücke nach Thema und Unterthema (auf der öffentlichen Seite heißt der Tab noch „B2-Redewendungen“). Die private Seite kann hier mehr, siehe unten. |
-| **B2-Mündliche Themen** | Acht Themen mit Fragen, Redemitteln, Notizfeld und Häkchen „Vorbereitet“. |
+| Pfeil links | eine Ebene zurück |
+| i | Hilfe zu dieser Seite |
+| Symbol rechts | **Einstellungen**: Stimme, Aussehen, Fortschritt sichern |
+| Zeile mit Symbolen | Tempo, Aussehen, Wiederholungen, Pause, Schleife und **Tipp** |
 
-### Hörliste
+Du siehst nur die Symbole, die auf der Seite etwas bewirken. Beim allerersten Tippen erklärt sich ein Symbol. Danach reicht ein Tippen.
 
-Feste Leiste oben (bleibt beim Scrollen sichtbar):
+## 2. Die sechs Bereiche
 
-- **▶ Alles** liest die sichtbare Gruppe vor. Sobald du Einträge ankreuzt, heißt der Knopf **▶ Auswahl (n)**. Nach jedem fertig gelesenen Eintrag verschwindet das Häkchen, und die Zahl sinkt.
-- **II** Pause (leuchtet blau, nochmal tippen = weiter). **■** Stopp (danach beginnt alles von vorn).
-- **↻ 1x** Wiederholungen pro Eintrag (1x bis 10x).
-- Schalter **Wort&Satz | Korrektur** mit Zahlen, die beim Lesen herunterzählen.
+Am Handy steht das Menü unten.
 
-Darunter: **Erkl.** (Erklärung mitlesen), **✓ Alle** und **✕ Keine**, der Bereich **Wort&Satz&Korrektur-Zonen**, Filter (Alle, Neu, rot, orange, grün) und die Liste.
-Beim Vorlesen wird **jedes Wort einzeln farbig markiert**, und die Liste scrollt zum nächsten Eintrag.
+### Heute
 
-### Private Seite
+Hier steht dein Plan für den Tag:
 
-Die Datei `privat/b2-beruf-privat.html` ist neu aufgebaut. Statt vieler Tabs gibt es fünf Bereiche (auf dem Handy unten, am Computer links):
+- **Kurzer Test** mit den 10 Redemitteln vom letzten Mal, sobald du welche geübt hast
+- **10 neue Redemittel**
+- **Wörter wiederholen**, höchstens 10 Wörter
+- Sprechen oder eine E-Mail schreiben, im Wechsel
+- **Grammatik**, ein Thema
 
-| Bereich | Inhalt |
+**So geht es:** Tippe auf **Start**. Jede Aufgabe hat eine eigene Seite. Am Ende führt ein Knopf zur nächsten Aufgabe.
+
+Jedes neue Redemittel übst du in drei Schritten: laut sprechen, Lücke füllen, eigenen Satz schreiben. Mit **Sätze korrigieren** bringst du deine Sätze danach zur [Fehlerliste](#5-fehlerliste).
+
+Unter **Heute zum Hören** kannst du die Redemittel und Wörter von heute anhören.
+
+### Wörter
+
+| Reiter | Was du dort machst |
 |---|---|
-| **Heute** | Tagesplan mit Test, 10 Redemitteln, Wörtern, Sprechen oder Schreiben und Grammatik. Dazu dein Fortschritt. |
-| **Wörter** | **Üben** (Karte, Lücke, Hören, Raten), **Liste** und **Meine Fehler**. Gewusste Wörter kommen nach 1, 3, 7, 14 und 30 Tagen wieder. |
-| **Redemittel** | 723 Redemittel nach Prüfungsteilen, mit Übersetzung, Suche und Ampel. |
-| **Prüfung** | **Sprechen** (acht Themen mit Uhr) und **Schreiben** (E-Mail und Forumsbeitrag). |
-| **Grammatik** | 16 Themen auf Albanisch und Deutsch, Übungen und 126 Videos. |
+| **Üben** | Ein Wort nach dem anderen, in vier Arten: **Karte**, **Lücke**, **Hören** und **Raten** |
+| **Liste** | Alle Wörter mit Satz, Erklärung und **Shqip zeigen**. Unten kannst du ein eigenes Wort speichern. |
+| **Fehler** | Eigene Sätze korrigieren und 30 typische Fehler üben |
 
-- **Ganzes Thema:** ▶ neben einem Thema liest alles darin vor. Die Ampel daneben stellt das ganze Thema ein (zweimal tippen, mit Rückgängig).
-- **Vorlesen:** Unten erscheint eine Leiste mit Pause, Stopp, Wiederholungen und Erklärung.
-- **Sprechuhr:** Sie läuft beim freien Sprechen, beim Vorlesen und beim Diktieren mit. Ziel: zwei Minuten.
-- **Mit Technik:** zeigt auch Wörter und Korrekturen über Buttons und Webseiten.
-- **Menü oben rechts:** Stimme, Hell/Dunkel, **Fortschritt sichern und laden**. So bringst du deinen Stand auch auf ein anderes Gerät.
+Bei der Karte sagst du selbst, ob du das Wort weißt: **Gewusst** oder **Noch nicht**. Ein gewusstes Wort kommt nach 1, 3, 7, 14 und 30 Tagen wieder. Ein Wort, das du nicht weißt, kommt gleich noch einmal.
 
-Die Version vor dem Umbau liegt in `privat/sicherung/`. Die folgenden Abschnitte beschreiben die öffentliche Seite.
+### Birkenbihl
 
-### Ampel und Zonen
+Sieben Geschichten, Wort für Wort auf Albanisch. Jede Geschichte hat vier Schritte:
 
-Jeder Eintrag hat eine kleine **Ampel**. Tippe darauf und wähle:
+1. **Dekodieren:** Rate die blauen Wörter und tippe dann darauf.
+2. **Aktiv hören:** Hör zu und lies mit. In drei Runden verschwindet das Albanische.
+3. **Passiv hören:** Der Text läuft leise, während du etwas anderes machst.
+4. **Aktiv werden:** Du baust den deutschen Satz aus dem Albanischen.
 
-| Knopf | Bedeutung | Verhalten |
+**Eigene Texte:** Tippe auf **Neuen Text dekodieren** und füge deinen Text ein, höchstens 1200 Zeichen. Danach hast du zwei Wege:
+
+- **Selbst dekodieren:** Die Seite füllt bekannte Wörter aus, den Rest schreibst du.
+- **Mit einer KI:** Tippe auf **Auftrag kopieren**, füge ihn bei einer KI ein und kopiere die Antwort zurück. Dann tippst du auf **Antwort übernehmen**.
+
+### Redemittel
+
+236 Sätze in acht Situationen. Öffne eine Situation und dann ein Thema. Oben kannst du auf Deutsch oder Albanisch suchen, unten ein eigenes Redemittel speichern.
+
+Neben jedem Thema stehen ▶ zum Anhören und eine Ampel für das ganze Thema.
+
+### Prüfung
+
+**Sprechen:** acht Themen mit Plan, Redemitteln, Beispieltext und möglichen Nachfragen.
+
+1. Tippe bei einem Thema auf **Üben**.
+2. Tippe auf **Sprechen starten** und sprich nach dem Plan. Das Ziel ist etwa eine Minute auf B1 und etwa zwei Minuten auf B2.
+3. Lies oder höre danach den Beispieltext und sprich noch einmal.
+4. Setze den Haken bei **Vorbereitet**, wenn du sicher bist.
+
+**Schreiben:** vier E-Mails und sechs Forumsbeiträge.
+
+1. Wähle **E-Mail** oder **Forumsbeitrag** und dann eine Aufgabe.
+2. Öffne den Bauplan.
+3. Tippe auf **20 Minuten starten** und schreib. Die Uhr läuft weiter, auch wenn du den Bereich wechselst.
+4. Prüfe deinen Text mit der Liste darunter.
+
+| Ziel | B1 | B2 |
 |---|---|---|
-| **Schwer** (rot) | Zone Schwer | bleibt in der Liste, roter Rahmen |
-| **Mittel** (orange) | Zone Mittel | bleibt in der Liste, oranger Rahmen |
-| **Leicht** (grün) | Zone Grün | bleibt in der Liste, grüner Rahmen |
-| **Aus** | keine Zone | Eintrag ist wieder neu |
+| E-Mail | 60 bis 90 Wörter | 100 bis 150 Wörter |
+| Forumsbeitrag | 60 bis 90 Wörter | 130 bis 170 Wörter |
 
-Jede Änderung verlangt eine Bestätigung: Auf dem Knopf steht **Sicher?**, ein zweiter Tipp führt es aus. Tippst du den Knopf der aktuellen Zone an, steht kurz **Du bist hier!** darauf.
+Mit **Für die Korrektur kopieren** kopierst du deinen Text mit einem Auftrag. Beim Schreiben ist auch die Aufgabe dabei. Schick ihn einer Lehrkraft oder einer KI.
 
-In einer **Zone-Ansicht** gibt es zusätzlich **✓ Gelernt** und **★ Beherrscht**. Diese Einträge verschwinden aus der normalen Liste. In der Zone **Beherrscht** gibt es außerdem **Entfernen** (mit **Sicher?**). Danach ist der Eintrag in der Seite weg.
+### Grammatik
 
-**Mehrere Einträge auf einmal verschieben:** Kreuze Einträge an. Unter der Leiste erscheint **Auswahl (n) verschieben** mit den Zonen. Ein Tipp zeigt **Sicher? (n)**, der zweite verschiebt alle. Danach erscheint kurz **Rückgängig**.
+16 Themen mit einer Regel auf Albanisch und Deutsch, Beispielen, Übung und passenden Videos. Ein Haken zeigt, dass alle Antworten richtig waren.
 
-### Stimme
+Unter **Alle Videos** findest du 126 Videos auf Albanisch. Sie öffnen sich bei YouTube.
 
-Menü **Stimme: Tempo und Sprecher** ganz oben: **Langsamer**, **Schneller**, Stimmenliste, **Stimme testen**, **Liste aktualisieren**, **Alle Stimmen zeigen**.
-Die Stimmen kommen vom Handy. Bessere deutsche Stimmen installierst du unter **Einstellungen, Bedienungshilfen, Gesprochene Inhalte, Stimmen, Deutsch**. Wenn eine Stimme in der Liste fehlt, gibt iOS sie nicht an Webseiten weiter.
+## 3. Vorlesen
 
-### Weitere Funktionen
+- ▶ neben einem Eintrag liest nur diesen Eintrag.
+- **▶ Alle** liest die ganze Liste. Vorher kommt immer die Frage **Sicher?**. Tippe dann noch einmal.
+- In **Liste** und **Fehler** kannst du Einträge ankreuzen. Dann liest der Knopf nur deine Auswahl.
 
-- **i-Knöpfe:** öffnen einen Hinweis direkt am Knopf (Überschrift „Information“, Knopfnamen als Kästchen). Erneutes Tippen oder Tippen außerhalb schließt ihn.
-- **🎤 Spracheingabe** bei den Eingabefeldern. Sie funktioniert nicht in jeder App. Dann hilft das Mikrofon der iPhone-Tastatur.
-- **Eigenes Wort hinzufügen** (unten auf der Seite).
-- **Gelernt-Status und Ampel** werden im Browser gespeichert.
+Beim Vorlesen erscheint unten eine Leiste. Dort kannst du anhalten, stoppen und die Werte ändern.
 
-## 6. Gedächtnis
-
-Claude legt Notizen im Projekt an, zum Beispiel:
-
-- Ziel und Kurs (telc B2 Beruf, Kurs ab Mitte Januar).
-- Sprachregel (immer Deutsch).
-- Neue Wörter und wiederkehrende Fehlerthemen (Artikel, Kasus, Wortwahl).
-- Technische Hinweise (iPhone, bevorzugte Erklärungsstufe).
-
-Der Export steht in `memory/GEDAECHTNIS.md`. Die vollständigen Listen stehen in `daten/WORTSCHATZ.md` und `daten/FEHLER.md`.
-
-## 7. Daten und Speicherung
-
-Die Seite speichert im Browser (`localStorage`):
-
-| Schlüssel | Inhalt |
+| Einstellung | Möglich |
 |---|---|
-| `wb2k` | gewusst / noch nicht (Karten) |
-| `wb2c` | eigene Wörter |
-| `wb2d` | Zonen und Status (r, o, g, l, b, x) |
-| `wb2r`, `wb2v` | Tempo und gewählte Stimme |
-| `wb2red` | eigene Redemittel |
-| `wb2mt` | Notizen und Häkchen der früheren mündlichen Themen |
-| `wb2mt2` | Notizen und Häkchen der acht telc-Themen (private Seite) |
-| `wb2wr` | Texte aus dem Tab Schreiben (private Seite) |
-| `wb2gr` | gelöste Übungen und gesehene Videos (private Seite) |
-| `wb2heute` | Tagesübung, Tests und eigene Sätze (private Seite) |
-| `wb2l` | Wiederholungsplan der Wörter (private Seite) |
-| `wb2log`, `wb2cfg`, `wb2tm` | Übungstage, Einstellungen, Schreibuhr (private Seite) |
+| Tempo | 0,5× bis 1,5× |
+| Wie oft lesen | 1× bis 10× |
+| Pause zwischen den Sätzen (Sanduhr) | 0 bis 60 Sekunden |
+| Schleife | an oder aus. Am Ende geht es von vorn los. |
 
-Der Fortschritt ist **pro Gerät, pro Browser und pro Seitenadresse** getrennt. Artefakt, HTML-Datei und GitHub-Seite teilen ihn nicht.
+**Gut zum Nachsprechen:** 3× lesen und 3 Sekunden Pause.
 
-## 8. GitHub und GitHub Pages
+## 4. Ampel und Zonen
 
-1. Repository anlegen und pushen: siehe `docs/GITHUB-PROMPT.md` (fertiger Prompt für Claude Code und alle Befehle).
-2. GitHub Pages aktivieren: **Settings, Pages, Deploy from a branch, Branch `main`, Ordner `/ (root)`**.
-3. Die Seite liegt dann unter `https://<NAME>.github.io/<REPO>/`.
-4. **Update:** neue `index.html` kopieren, `node scripts/generate-md.mjs` ausführen, committen und pushen.
+Mit der Ampel ordnest du, wie gut du etwas kannst. So übst du nur das, was du brauchst.
 
-**Nicht auf GitHub:** `privat/`, `memory/`, `rezerv/`, `docs/CHAT-VERLAUF.md` und `docs/PROMPTS.md` stehen in `.gitignore`. Die private Seite nie als `index.html` kopieren.
+| Zone | Zeichen | Was passiert? |
+|---|---|---|
+| **Schwer** | rot | bleibt in der Liste |
+| **Mittel** | orange | bleibt in der Liste |
+| **Leicht** | grün | bleibt in der Liste |
+| **Gelernt** | ✓ | verschwindet aus „Alle“ |
+| **Beherrscht** | ★ | verschwindet aus „Alle“ |
 
-Claude in der Chat-Oberfläche kann nicht selbst nach GitHub pushen, weil es dort keinen Zugang zu deinem Konto hat. Dafür brauchst du Claude Code oder das Terminal.
+**Ampel einstellen:** Tippe auf die Ampel und wähle eine Zone. Der Knopf fragt **Sicher?**, dann tippst du noch einmal. Mit **Rückgängig** nimmst du es kurz danach zurück. **Aus** löscht die Ampel.
 
-## 9. Bekannte Grenzen
+**Zone ansehen:** Tippe auf einen farbigen Punkt. Am Handy stehen die Punkte unten über dem Menü. Tippst du den gewählten Punkt noch einmal an, wird die Zone vorgelesen.
 
-- Stimmen und Mikrofon hängen vom Gerät und von der App ab.
-- Das Mitlesen ist nur so genau, wie die Stimme Wortgrenzen meldet. Sonst schätzt die Seite.
-- Der Fortschritt wird nicht synchronisiert (siehe Abschnitt 7).
-- **Entfernen** nimmt einen Eintrag aus der Seite. Er bleibt in der Datei und kann wiederhergestellt werden.
+**Mehrere auf einmal:** Kreuze in **Liste** oder **Fehler** Einträge an. Dann erscheint eine Ampel für alle zusammen.
 
-## 10. Fehlerbehebung
+**Etwas entfernen:** In der Zone Beherrscht gibt es meistens **Aus der Liste entfernen**. Der Eintrag liegt danach unter **Weg**. Stellst du dort die Ampel auf **Aus**, kommt er zurück.
+
+## 5. Fehlerliste
+
+Hier lernst du aus deinen eigenen Sätzen. Die Korrektur macht eine KI, die du selbst auswählst.
+
+1. Öffne **Wörter** und dann **Fehler**.
+2. Schreib deine Sätze, jeden in eine neue Zeile, höchstens 20 auf einmal.
+3. Tippe auf **Auftrag kopieren** und füge ihn bei einer KI ein.
+4. Kopiere die ganze Antwort zurück in die Seite.
+5. Tippe auf **Antwort übernehmen**.
+
+Sätze mit Fehlern stehen jetzt unter **Meine Fehler**. Richtige Sätze kommen nicht in die Liste.
+
+| Farbe | Bedeutung |
+|---|---|
+| Rot | falsch oder zu viel |
+| Roter Strich | hier fehlt etwas |
+| Grün | so ist es richtig |
+
+Darunter stehen eine kurze Erklärung und der Satz auf Albanisch. Mit **Noch einmal schreiben** verdeckst du die Lösung und schreibst den Satz selbst.
+
+**Wichtig:** Schreib keine Namen und keine privaten Daten in Texte für eine KI. Auch eine KI macht Fehler. Frag im Zweifel eine Lehrkraft.
+
+## 6. Fortschritt sichern
+
+Dein Fortschritt liegt nur in diesem Browser auf diesem Gerät. Löschst du die Browserdaten, ist er weg. Sichere ihn deshalb ab und zu.
+
+**Sichern:** Öffne oben rechts die Einstellungen und tippe auf **Als Datei speichern** oder **Als Text kopieren**.
+
+**Auf ein anderes Gerät bringen:**
+
+1. Schick dir die Datei oder den Text, zum Beispiel per E-Mail.
+2. Öffne die Seite auf dem anderen Gerät und dort die Einstellungen.
+3. Tippe auf **Datei wählen**, oder füge den Text ein.
+4. Tippe auf **Text laden** und dann noch einmal zur Bestätigung.
+
+**Achtung:** Das Laden ersetzt den Fortschritt auf diesem Gerät. Beide Stände werden nicht gemischt.
+
+## 7. Probleme und Lösungen
 
 | Problem | Lösung |
 |---|---|
-| Seite zeigt alte Version | Datei ersetzen, Seite im Artefakt neu laden, Safari schließen und neu öffnen |
-| Keine neue Stimme in der Liste | Safari komplett schließen, **Liste aktualisieren**, **Alle Stimmen zeigen** |
-| Zone zeigt nichts | Die andere Gruppe (Wort&Satz / Korrektur) antippen |
-| Link in der Anweisung fehlt | Zeilen kurz halten, Link in eigene Zeile, nach dem Einfügen prüfen |
-| Gelöschte Einträge zurückholen | Zone öffnen und **Zurückholen** tippen. Bei **Entfernen** Claude bitten. |
+| Ich sehe noch die alte Version. | Am Computer: Strg + F5. Am Handy: Seite schließen und neu öffnen. Lösche nicht die Websitedaten, sonst ist dein Fortschritt weg. |
+| Ich höre nichts. | Prüfe die Lautstärke und ob das Handy stumm ist. Teste die Stimme in den Einstellungen mit **Stimme testen**. |
+| Die Stimme klingt schlecht. | Wähle in den Einstellungen eine andere. Die Stimmen kommen von deinem Gerät. Neue deutsche Stimmen installierst du in den Einstellungen des Geräts. Danach tippst du auf **Liste aktualisieren**. |
+| Das Vorlesen stoppt, wenn der Bildschirm ausgeht. | Stell die automatische Sperre am Handy für diese Zeit aus. |
+| Das Mikrofon geht nicht. | Erlaube das Mikrofon im Browser. Nicht jeder Browser kann diktieren. Dann hilft das Mikrofon auf der Tastatur des Handys. |
+| Ein Eintrag ist verschwunden. | Schau bei den Punkten Gelernt und Beherrscht nach und unter **Weg**. |
+| Die Antwort der KI wird nicht angenommen. | Kopiere die ganze Antwort. Ändere deine Sätze nicht, bevor du sie übernommen hast. |
+| Mein Fortschritt fehlt. | Benutzt du denselben Browser und dasselbe Gerät? Prüfe auch, ob oben das richtige Niveau gewählt ist. Sonst lade deine letzte Sicherung. |
+
+Hast du einen Fehler gefunden? Schreib bitte ein [Issue](https://github.com/AltinTorba/b2-beruf-lernseite/issues). Schreib dort keine privaten Daten hinein, denn es ist öffentlich.
+
+## 8. Für Entwickler
+
+### Aufbau
+
+Alles steht in `index.html`: zuerst CSS, dann die Inhalte in `const D`, dann das Programm. Es gibt kein Framework und keinen Build-Schritt. Zum Testen reicht ein Doppelklick auf die Datei.
+
+### Speicher
+
+Die Seite speichert im `localStorage` des Browsers. **Diese Schlüssel nie umbenennen**, sonst verlieren alle ihren Fortschritt.
+
+| Schlüssel | Inhalt |
+|---|---|
+| `wb2d` | Ampel aller Einträge: `r`, `o`, `g`, `l`, `b`, `x` (Schwer bis Beherrscht, `x` = entfernt) |
+| `wb2k` | Wörter: gewusst oder nicht |
+| `wb2l` | Wörter: wann sie wiederkommen |
+| `wb2c` | eigene Wörter |
+| `wb2red` | eigene Redemittel |
+| `wb2fe` | eigene Fehler mit Korrektur |
+| `wb2bb` | Birkenbihl: geschaffte Schritte und eigene Texte |
+| `wb2heute`, `wb2heutem` | Tagesplan, Test und eigene Sätze auf B2 und auf B1 |
+| `wb2mtp` | Sprechen: Notizen, Zeit und „Vorbereitet“ |
+| `wb2wr` | Schreiben: deine Texte |
+| `wb2gr` | Grammatik: Übungen und gesehene Videos |
+| `wb2log` | Übungstage |
+| `wb2cfg`, `wb2r`, `wb2v` | Einstellungen, Tempo, Stimme |
+| `wb2fed`, `wb2tm` | Entwurf der Fehlerliste und Schreibuhr. Sie sind nicht in der Sicherung. |
+
+Einträge auf B1 haben in den gemeinsamen Schlüsseln ein `m` im Namen, zum Beispiel `R:m:…`. So bleibt der Fortschritt getrennt.
+
+### Regeln für Änderungen
+
+- Funktionen auf B1 und B2 gleich halten.
+- Jeder B1-Satz braucht Shqip und eine B2-Version.
+- Zu jeder neuen Funktion gehören ein Tipp und ein Text in der Hilfe.
+- In Handy- und Computergröße testen.
+- Keine privaten oder fremden Inhalte veröffentlichen. Alte Commits bleiben sichtbar.
+- Danach `README.md` und dieses Handbuch prüfen.
+
+### Veröffentlichen
+
+Die Seite läuft über GitHub Pages. Nach einem Push auf `main` ist die neue Version meistens nach ein bis zwei Minuten online.
