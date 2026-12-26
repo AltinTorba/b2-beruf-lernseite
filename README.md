@@ -15,7 +15,7 @@ Für alle, die sich auf einen Kurs oder eine Prüfung „Deutsch für den Beruf 
 | Bereich | Was du dort machst |
 |---|---|
 | **Heute** | Ein Plan für jeden Tag. Jede Aufgabe hat eine eigene Seite, am Ende geht es zur nächsten. |
-| **Wörter** | 34 wichtige Wörter mit Karten, Lücken, Hören und Raten. Dazu 30 typische Fehler und eigene Wörter. |
+| **Wörter** | 34 wichtige Wörter mit Karten, Lücken, Hören und Raten. Dazu eigene Wörter, 30 typische Fehler und eine **Fehlerliste** für deine eigenen Sätze. |
 | **Birkenbihl** | 7 Geschichten, Wort für Wort auf Albanisch dekodiert, in vier Schritten. Eigene Texte sind möglich. |
 | **Redemittel** | 236 Sätze für Situationen im Beruf, zum Beispiel Telefon, Bewerbung und Reklamation. |
 | **Prüfung** | 8 Sprechthemen mit Uhr, 4 E-Mails und 6 Forumsbeiträge mit Bauplan. |
@@ -26,6 +26,7 @@ Für alle, die sich auf einen Kurs oder eine Prüfung „Deutsch für den Beruf 
 - **Zwei Niveaus:** Oben wechselst du zwischen B1 und B2. Der Knopf „So klingt es auf B2“ zeigt zu jedem eingebauten B1-Satz eine Version auf höherem Niveau.
 - **Vorlesen:** Tempo, Wiederholungen, Pause zum Nachsprechen und Schleife sind einstellbar.
 - **Ampel:** Du ordnest alles in Schwer, Mittel, Leicht, Gelernt und Beherrscht und übst nur die Zone, die du brauchst.
+- **Fehlerliste:** Du schreibst eigene Sätze und lässt sie von einer KI deiner Wahl korrigieren (kopieren und einfügen). Dein Fehler steht in Rot, darunter die richtige Version mit Erklärung und Albanisch. Danach schreibst du den Satz noch einmal selbst.
 - **Hilfe:** Hinter dem i stehen Erklärungen, in den meisten Bereichen gibt es einen Tipp zum Üben.
 - **Hell und Dunkel**, für Handy und Computer.
 
