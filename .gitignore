@@ -27,3 +27,5 @@ desktop.ini
 # Node
 node_modules/
 *.log
+
+daten/FEHLER.md
