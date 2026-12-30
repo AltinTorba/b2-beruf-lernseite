@@ -18,15 +18,16 @@ Dieses Handbuch erklärt die Lernseite Schritt für Schritt. Namen von Knöpfen 
 ## 1. Erste Schritte
 
 1. Öffne die Seite. Du brauchst kein Konto und keine Installation.
-2. Wähle oben dein Niveau: **B1** oder **B2**.
+2. Wähle oben dein Niveau: **A1**, **A2**, **B1** oder **B2**. Am Handy öffnet der blaue Knopf die Auswahl.
 3. Tippe bei **Heute** auf **Start**.
 
-### B1 oder B2?
+### Welches Niveau?
 
+- **A1** hat ganz kurze, einfache Sätze. **A2** hat einfache Sätze für den Alltag im Beruf.
 - **B1** hat einfachere Sätze, Texte, Aufgaben und Regeln.
 - **B2** hat Sätze und Aufgaben wie in der Prüfung.
-- Auf B1 zeigt der Knopf **So klingt es auf B2** den Satz auf höherem Niveau. Bei Sprechen, Schreiben und Grammatik führt ein Knopf zum selben Thema auf B2.
-- Jedes Niveau hat einen eigenen Fortschritt. Nur die Wörter, die Fehler und deine eigenen Einträge sind auf beiden Niveaus gleich.
+- Der Knopf **So klingt es auf …** zeigt den Satz immer eine Stufe höher: von A1 auf A2, von A2 auf B1 und von B1 auf B2. Bei Sprechen, Schreiben und Grammatik führt ein Knopf zum nächsten Niveau.
+- Jedes Niveau hat einen eigenen Fortschritt. Die Wörter sind für A1 und A2 gemeinsam und für B1 und B2 gemeinsam. Das Lexikon, **Alle Regeln** und deine eigenen Einträge sind überall gleich.
 
 ### Oben auf der Seite
 
@@ -65,6 +66,7 @@ Unter **Heute zum Hören** kannst du die Redemittel und Wörter von heute anhör
 |---|---|
 | **Üben** | Ein Wort nach dem anderen, in vier Arten: **Karte**, **Lücke**, **Hören** und **Raten** |
 | **Liste** | Alle Wörter mit Satz, Erklärung und **Shqip zeigen**. Unten kannst du ein eigenes Wort speichern. |
+| **Lexikon** | 330 Wörter von A1 bis B1 nach Themen. Mit **10 Wörter üben** siehst du das Shqip und sagst das deutsche Wort. |
 | **Fehler** | Eigene Sätze korrigieren und 30 typische Fehler üben |
 
 Bei der Karte sagst du selbst, ob du das Wort weißt: **Gewusst** oder **Noch nicht**. Ein gewusstes Wort kommt nach 1, 3, 7, 14 und 30 Tagen wieder. Ein Wort, das du nicht weißt, kommt gleich noch einmal.
@@ -85,7 +87,7 @@ Sieben Geschichten, Wort für Wort auf Albanisch. Jede Geschichte hat vier Schri
 
 ### Redemittel
 
-236 Sätze in acht Situationen. Öffne eine Situation und dann ein Thema. Oben kannst du auf Deutsch oder Albanisch suchen, unten ein eigenes Redemittel speichern.
+236 Sätze in acht Situationen auf B2, je 120 einfache Sätze auf A1 und A2. Öffne eine Situation und dann ein Thema. Oben kannst du auf Deutsch oder Albanisch suchen, unten ein eigenes Redemittel speichern.
 
 Neben jedem Thema stehen ▶ zum Anhören und eine Ampel für das ganze Thema.
 
@@ -94,29 +96,33 @@ Neben jedem Thema stehen ▶ zum Anhören und eine Ampel für das ganze Thema.
 **Sprechen:** acht Themen mit Plan, Redemitteln, Beispieltext und möglichen Nachfragen.
 
 1. Tippe bei einem Thema auf **Üben**.
-2. Tippe auf **Sprechen starten** und sprich nach dem Plan. Das Ziel ist etwa eine Minute auf B1 und etwa zwei Minuten auf B2.
+2. Tippe auf **Sprechen starten** und sprich nach dem Plan. Das Ziel ist etwa 30 Sekunden auf A1, 45 Sekunden auf A2, eine Minute auf B1 und zwei Minuten auf B2.
 3. Lies oder höre danach den Beispieltext und sprich noch einmal.
 4. Setze den Haken bei **Vorbereitet**, wenn du sicher bist.
 
-**Schreiben:** vier E-Mails und sechs Forumsbeiträge.
+**Schreiben:** vier E-Mails und sechs Forumsbeiträge. Auf A1 und A2 sind es vier E-Mails und vier Kurznachrichten mit Mustertext.
 
 1. Wähle **E-Mail** oder **Forumsbeitrag** und dann eine Aufgabe.
 2. Öffne den Bauplan.
 3. Tippe auf **20 Minuten starten** und schreib. Die Uhr läuft weiter, auch wenn du den Bereich wechselst.
 4. Prüfe deinen Text mit der Liste darunter.
 
-| Ziel | B1 | B2 |
-|---|---|---|
-| E-Mail | 60 bis 90 Wörter | 100 bis 150 Wörter |
-| Forumsbeitrag | 60 bis 90 Wörter | 130 bis 170 Wörter |
+| Ziel | A1 | A2 | B1 | B2 |
+|---|---|---|---|---|
+| E-Mail | 20 bis 30 Wörter | 30 bis 40 Wörter | 60 bis 90 Wörter | 100 bis 150 Wörter |
+| Forumsbeitrag oder Kurznachricht | 20 bis 30 Wörter | 30 bis 40 Wörter | 60 bis 90 Wörter | 130 bis 170 Wörter |
+
+**Lesen (nur B2):** sechs Einheiten. Lies den Text, beantworte drei Fragen, forme zwei Sätze um und schreib dann selbst. Ein Mustertext hilft dir beim Vergleichen.
 
 Mit **Für die Korrektur kopieren** kopierst du deinen Text mit einem Auftrag. Beim Schreiben ist auch die Aufgabe dabei. Schick ihn einer Lehrkraft oder einer KI.
 
 ### Grammatik
 
-16 Themen mit einer Regel auf Albanisch und Deutsch, Beispielen, Übung und passenden Videos. Ein Haken zeigt, dass alle Antworten richtig waren.
+Auf A1 sind es 12 Themen, auf A2 15, auf B1 und B2 je 16, mit einer Regel auf Albanisch und Deutsch, Beispielen, Übung und, auf B1 und B2, passenden Videos. Ein Haken zeigt, dass alle Antworten richtig waren.
 
-Unter **Alle Videos** findest du 126 Videos auf Albanisch. Sie öffnen sich bei YouTube.
+**Alle Regeln** ist die allgemeine Grammatik: 69 Regeln von A1 bis B2, auf Albanisch erklärt, mit Tabellen und Beispielen. Du kannst nach Niveau filtern oder suchen.
+
+Unter **Videos** findest du 126 Videos auf Albanisch. Sie öffnen sich bei YouTube.
 
 ## 3. Vorlesen
 
@@ -226,7 +232,7 @@ Die Seite speichert im `localStorage` des Browsers. **Diese Schlüssel nie umben
 | `wb2red` | eigene Redemittel |
 | `wb2fe` | eigene Fehler mit Korrektur |
 | `wb2bb` | Birkenbihl: geschaffte Schritte und eigene Texte |
-| `wb2heute`, `wb2heutem` | Tagesplan, Test und eigene Sätze auf B2 und auf B1 |
+| `wb2heute`, `wb2heutem`, `wb2heutea2`, `wb2heutea1` | Tagesplan, Test und eigene Sätze auf B2, B1, A2 und A1 |
 | `wb2mtp` | Sprechen: Notizen, Zeit und „Vorbereitet“ |
 | `wb2wr` | Schreiben: deine Texte |
 | `wb2gr` | Grammatik: Übungen und gesehene Videos |
@@ -234,12 +240,12 @@ Die Seite speichert im `localStorage` des Browsers. **Diese Schlüssel nie umben
 | `wb2cfg`, `wb2r`, `wb2v` | Einstellungen, Tempo, Stimme |
 | `wb2fed`, `wb2tm` | Entwurf der Fehlerliste und Schreibuhr. Sie sind nicht in der Sicherung. |
 
-Einträge auf B1 haben in den gemeinsamen Schlüsseln ein `m` im Namen, zum Beispiel `R:m:…`. So bleibt der Fortschritt getrennt.
+Einträge auf B1 haben in den gemeinsamen Schlüsseln ein `m` im Namen, zum Beispiel `R:m:…`. Auf A1 und A2 heißt es zum Beispiel `R:a1:…` und `R:a2:…`, bei den Wörtern `W:a:…`, im Lexikon `V:…` und in der allgemeinen Grammatik `GG:…`. So bleibt der Fortschritt getrennt. Die Nummern der Redemittel auf A1 und A2 folgen der Reihenfolge in `D.RA`: neue Einträge nur hinten anfügen.
 
 ### Regeln für Änderungen
 
-- Funktionen auf B1 und B2 gleich halten.
-- Jeder B1-Satz braucht Shqip und eine B2-Version.
+- Funktionen auf allen vier Niveaus gleich halten.
+- Jeder Satz auf A1, A2 und B1 braucht Shqip und eine Version eine Stufe höher.
 - Zu jeder neuen Funktion gehören ein Tipp und ein Text in der Hilfe.
 - In Handy- und Computergröße testen.
 - Keine privaten oder fremden Inhalte veröffentlichen. Alte Commits bleiben sichtbar.
