@@ -73,7 +73,12 @@ Bei der Karte sagst du selbst, ob du das Wort weißt: **Gewusst** oder **Noch ni
 
 ### Birkenbihl
 
-Sieben Geschichten, Wort für Wort auf Albanisch. Jede Geschichte hat vier Schritte:
+Wort für Wort auf Albanisch, mit zwei Reitern:
+
+- **Geschichten:** sieben Geschichten auf jedem Niveau
+- **Redemittel:** alle Sätze aus dem Bereich Redemittel. Tippe auf einen Teil und wähle ein Thema. Die Ampel ist in beiden Bereichen dieselbe.
+
+Jede Geschichte und jedes Thema hat vier Schritte:
 
 1. **Dekodieren:** Rate die blauen Wörter und tippe dann darauf.
 2. **Aktiv hören:** Hör zu und lies mit. In drei Runden verschwindet das Albanische.
@@ -241,6 +246,8 @@ Die Seite speichert im `localStorage` des Browsers. **Diese Schlüssel nie umben
 | `wb2fed`, `wb2tm` | Entwurf der Fehlerliste und Schreibuhr. Sie sind nicht in der Sicherung. |
 
 Einträge auf B1 haben in den gemeinsamen Schlüsseln ein `m` im Namen, zum Beispiel `R:m:…`. Auf A1 und A2 heißt es zum Beispiel `R:a1:…` und `R:a2:…`, bei den Wörtern `W:a:…`, im Lexikon `V:…` und in der allgemeinen Grammatik `GG:…`. So bleibt der Fortschritt getrennt. Die Nummern der Redemittel auf A1 und A2 folgen der Reihenfolge in `D.RA`: neue Einträge nur hinten anfügen.
+
+Die dekodierten Redemittel stehen in `D.BR` (B2), `D.BR1` (B1) und `D.BRA` (A1 und A2), im Format `Wort~shqip`. Ein `*` davor macht das Wort blau, `_` steht für ein Leerzeichen. Der Wortlaut muss genau gleich sein wie im Redemittel. Ändert sich ein Satz, muss auch die dekodierte Fassung geändert werden. Ein neuer Satz ohne dekodierte Fassung fehlt bei Birkenbihl. Geschaffte Schritte stehen in `wb2bb` unter `r` und der Nummer des ersten Redemittels im Thema.
 
 ### Regeln für Änderungen
 
