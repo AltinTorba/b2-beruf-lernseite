@@ -10,7 +10,7 @@ Eine kostenlose Lernseite für Deutsch im Beruf, auf den Niveaus **A1, A2, B1 un
 
 Für alle, die sich auf einen Kurs oder eine Prüfung „Deutsch für den Beruf B2“ vorbereiten, besonders für Menschen, die Albanisch sprechen.
 
-## Die sechs Bereiche
+## Die fünf Bereiche
 
 | Bereich | Was du dort machst |
 |---|---|
@@ -18,8 +18,9 @@ Für alle, die sich auf einen Kurs oder eine Prüfung „Deutsch für den Beruf 
 | **Wörter** | 34 Berufswörter (B1 und B2) und 48 Grundwörter (A1 und A2) mit Karten, Lücken, Hören und Raten. Dazu ein **Lexikon** mit 330 Wörtern nach Themen, eigene Wörter, 30 typische Fehler und eine **Fehlerliste** für deine eigenen Sätze. |
 | **Birkenbihl** | 7 Geschichten und alle Redemittel, Wort für Wort auf Albanisch dekodiert, in vier Schritten, auf allen vier Niveaus. Eigene Texte sind möglich. |
 | **Redemittel** | 236 Sätze auf B2, dazu 120 einfache Sätze auf A1 und auf A2, für Situationen im Beruf, zum Beispiel Telefon, Bewerbung und Reklamation. |
-| **Prüfung** | 8 Sprechthemen mit Uhr, 4 E-Mails und 6 Forumsbeiträge mit Bauplan. Auf A1 und A2 kurze Texte mit Mustertext, auf B2 zusätzlich 6 Einheiten **Lesen und Schreiben**. |
-| **Grammatik** | 12 Themen auf A1, 15 auf A2 und 16 auf B1 und B2, mit Erklärung und Übungen. **Alle Regeln** ist eine allgemeine Grammatik von A1 bis B2 mit 69 Regeln auf Albanisch. Dazu 126 Videos. |
+| **Training: Übungen** | Acht kurze Übungen: Listen! (hören), Matchmaker (Paare), Writing test (schreiben), Heartman (Buchstaben raten), Blitzrunde (60 Sekunden), Wortfamilien (20 Bäume), Satz-Puzzle (80 Sätze zur Verbstellung) und der, die, das gegen die Zeit. |
+| **Training: Prüfung** | 8 Sprechthemen mit Uhr, 4 E-Mails und 6 Forumsbeiträge mit Bauplan. Auf A1 und A2 kurze Texte mit Mustertext, auf B2 zusätzlich 6 Einheiten **Lesen und Schreiben**. |
+| **Training: Grammatik** | 12 Themen auf A1, 15 auf A2 und 16 auf B1 und B2, mit Erklärung und Übungen. **Alle Regeln** ist eine allgemeine Grammatik von A1 bis B2 mit 69 Regeln auf Albanisch. Dazu 126 Videos. |
 
 ## Das kann die Seite
 

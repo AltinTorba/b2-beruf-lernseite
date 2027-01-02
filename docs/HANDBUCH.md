@@ -7,7 +7,7 @@ Dieses Handbuch erklärt die Lernseite Schritt für Schritt. Namen von Knöpfen 
 ## Inhalt
 
 1. [Erste Schritte](#1-erste-schritte)
-2. [Die sechs Bereiche](#2-die-sechs-bereiche)
+2. [Die fünf Bereiche](#2-die-fünf-bereiche)
 3. [Vorlesen](#3-vorlesen)
 4. [Ampel und Zonen](#4-ampel-und-zonen)
 5. [Fehlerliste](#5-fehlerliste)
@@ -40,9 +40,9 @@ Dieses Handbuch erklärt die Lernseite Schritt für Schritt. Namen von Knöpfen 
 
 Du siehst nur die Symbole, die auf der Seite etwas bewirken. Beim allerersten Tippen erklärt sich ein Symbol. Danach reicht ein Tippen.
 
-## 2. Die sechs Bereiche
+## 2. Die fünf Bereiche
 
-Am Handy steht das Menü unten.
+Am Handy steht das Menü unten: Heute, Wörter, Birkenbihl, Redemittel und Training. Grammatik und Prüfung findest du bei Training.
 
 ### Heute
 
@@ -96,7 +96,24 @@ Jede Geschichte und jedes Thema hat vier Schritte:
 
 Neben jedem Thema stehen ▶ zum Anhören und eine Ampel für das ganze Thema.
 
-### Prüfung
+### Training
+
+Oben wählst du **Übungen**, **Grammatik** oder **Prüfung**. Es gibt acht Übungen auf allen vier Niveaus:
+
+| Übung | Was du machst |
+|---|---|
+| **Listen!** | Ein Wort hören und die albanische Bedeutung wählen |
+| **Matchmaker** | Deutsch und Albanisch verbinden |
+| **Writing test** | Das deutsche Wort schreiben, Nomen mit Artikel |
+| **Heartman** | Das Wort Buchstabe für Buchstabe raten, mit sechs Herzen |
+| **Blitzrunde** | 60 Sekunden mit schweren und mittleren Wörtern |
+| **Wortfamilien** | Aus einem Wortstamm wächst ein Baum. Am Ende baust du selbst ein neues Wort. |
+| **Satz-Puzzle** | Satzteile ordnen. Danach siehst du die Regel zur Verbstellung. |
+| **der, die, das** | Artikel gegen die Zeit: der ist blau, die ist rot, das ist grün |
+
+Schwere und mittlere Wörter kommen zuerst. Machst du bei einem Wort ohne Ampel einen Fehler, steht es danach auf **Mittel**. Bei **der, die, das** ändert sich die Ampel nicht, schwache Nomen merkt sich die Übung selbst. Auf B2 kommen zu den Berufswörtern die Wörter aus dem Lexikon B1.
+
+### Training: Prüfung
 
 **Sprechen:** acht Themen mit Plan, Redemitteln, Beispieltext und möglichen Nachfragen.
 
@@ -121,7 +138,7 @@ Neben jedem Thema stehen ▶ zum Anhören und eine Ampel für das ganze Thema.
 
 Mit **Für die Korrektur kopieren** kopierst du deinen Text mit einem Auftrag. Beim Schreiben ist auch die Aufgabe dabei. Schick ihn einer Lehrkraft oder einer KI.
 
-### Grammatik
+### Training: Grammatik
 
 Auf A1 sind es 12 Themen, auf A2 15, auf B1 und B2 je 16, mit einer Regel auf Albanisch und Deutsch, Beispielen, Übung und, auf B1 und B2, passenden Videos. Ein Haken zeigt, dass alle Antworten richtig waren.
 
@@ -241,6 +258,7 @@ Die Seite speichert im `localStorage` des Browsers. **Diese Schlüssel nie umben
 | `wb2mtp` | Sprechen: Notizen, Zeit und „Vorbereitet“ |
 | `wb2wr` | Schreiben: deine Texte |
 | `wb2gr` | Grammatik: Übungen und gesehene Videos |
+| `wb2tr` | Training: Runden, Rekorde, fertige Wortfamilien, gelöste und schwache Sätze, schwache Artikel |
 | `wb2log` | Übungstage |
 | `wb2cfg`, `wb2r`, `wb2v` | Einstellungen, Tempo, Stimme |
 | `wb2fed`, `wb2tm` | Entwurf der Fehlerliste und Schreibuhr. Sie sind nicht in der Sicherung. |
@@ -248,6 +266,8 @@ Die Seite speichert im `localStorage` des Browsers. **Diese Schlüssel nie umben
 Einträge auf B1 haben in den gemeinsamen Schlüsseln ein `m` im Namen, zum Beispiel `R:m:…`. Auf A1 und A2 heißt es zum Beispiel `R:a1:…` und `R:a2:…`, bei den Wörtern `W:a:…`, im Lexikon `V:…` und in der allgemeinen Grammatik `GG:…`. So bleibt der Fortschritt getrennt. Die Nummern der Redemittel auf A1 und A2 folgen der Reihenfolge in `D.RA`: neue Einträge nur hinten anfügen.
 
 Die dekodierten Redemittel stehen in `D.BR` (B2), `D.BR1` (B1) und `D.BRA` (A1 und A2), im Format `Wort~shqip`. Ein `*` davor macht das Wort blau, `_` steht für ein Leerzeichen. Der Wortlaut muss genau gleich sein wie im Redemittel. Ändert sich ein Satz, muss auch die dekodierte Fassung geändert werden. Ein neuer Satz ohne dekodierte Fassung fehlt bei Birkenbihl. Geschaffte Schritte stehen in `wb2bb` unter `r` und der Nummer des ersten Redemittels im Thema.
+
+Die Sätze im Satz-Puzzle stehen in `D.PZ` (je Thema vier Sätze: A1, A2, B1, B2), die Wortfamilien in `D.WF`. Neue Themen nur hinten anfügen, denn der Fortschritt hängt an der Reihenfolge. Bei Wortfamilien die erste Angabe (Kennung) nie ändern.
 
 ### Regeln für Änderungen
 
